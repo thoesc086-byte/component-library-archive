@@ -1,0 +1,1872 @@
+[
+  {
+    "index": 1,
+    "menu": "一级菜单 · 编辑器",
+    "label": "剪辑",
+    "rowId": "2:2245",
+    "iconFrameId": "2:2251",
+    "iconNodeId": "2:2252",
+    "originalNodeId": "I0:864;108:2637",
+    "iconPath": "figma-icons/001-剪辑.svg"
+  },
+  {
+    "index": 2,
+    "menu": "一级菜单 · 编辑器",
+    "label": "音频",
+    "rowId": "2:2256",
+    "iconFrameId": "2:2262",
+    "iconNodeId": "2:2263",
+    "originalNodeId": "I0:865;108:2637",
+    "iconPath": "figma-icons/002-音频.svg"
+  },
+  {
+    "index": 3,
+    "menu": "一级菜单 · 编辑器",
+    "label": "文字",
+    "rowId": "2:2268",
+    "iconFrameId": "2:2274",
+    "iconNodeId": "2:2275",
+    "originalNodeId": "I0:866;108:2637",
+    "iconPath": "figma-icons/003-文字.svg"
+  },
+  {
+    "index": 4,
+    "menu": "一级菜单 · 编辑器",
+    "label": "字幕",
+    "rowId": "2:2281",
+    "iconFrameId": "2:2287",
+    "iconNodeId": "2:2288",
+    "originalNodeId": "I0:867;108:2637",
+    "iconPath": "figma-icons/004-字幕.svg"
+  },
+  {
+    "index": 5,
+    "menu": "一级菜单 · 编辑器",
+    "label": "画中画",
+    "rowId": "2:2300",
+    "iconFrameId": "2:2306",
+    "iconNodeId": "2:2307",
+    "originalNodeId": "I0:868;108:2637",
+    "iconPath": "figma-icons/005-画中画.svg"
+  },
+  {
+    "index": 6,
+    "menu": "一级菜单 · 编辑器",
+    "label": "贴纸",
+    "rowId": "2:2318",
+    "iconFrameId": "2:2324",
+    "iconNodeId": "2:2325",
+    "originalNodeId": "I0:869;108:2637",
+    "iconPath": "figma-icons/006-贴纸.svg"
+  },
+  {
+    "index": 7,
+    "menu": "一级菜单 · 编辑器",
+    "label": "涂鸦",
+    "rowId": "2:2330",
+    "iconFrameId": "2:2336",
+    "iconNodeId": "2:2337",
+    "originalNodeId": "I0:870;108:2637",
+    "iconPath": "figma-icons/007-涂鸦.svg"
+  },
+  {
+    "index": 8,
+    "menu": "一级菜单 · 编辑器",
+    "label": "特效",
+    "rowId": "2:2343",
+    "iconFrameId": "2:2349",
+    "iconNodeId": "2:2350",
+    "originalNodeId": "I0:871;108:2637",
+    "iconPath": "figma-icons/008-特效.svg"
+  },
+  {
+    "index": 9,
+    "menu": "一级菜单 · 编辑器",
+    "label": "滤镜",
+    "rowId": "2:2356",
+    "iconFrameId": "2:2362",
+    "iconNodeId": "2:2363",
+    "originalNodeId": "I0:872;108:2637",
+    "iconPath": "figma-icons/009-滤镜.svg"
+  },
+  {
+    "index": 10,
+    "menu": "一级菜单 · 编辑器",
+    "label": "美颜",
+    "rowId": "2:2368",
+    "iconFrameId": "2:2374",
+    "iconNodeId": "2:2375",
+    "originalNodeId": "I0:873;108:2637",
+    "iconPath": "figma-icons/010-美颜.svg"
+  },
+  {
+    "index": 11,
+    "menu": "一级菜单 · 编辑器",
+    "label": "画幅",
+    "rowId": "2:2389",
+    "iconFrameId": "2:2395",
+    "iconNodeId": "2:2396",
+    "originalNodeId": "I0:874;108:2637",
+    "iconPath": "figma-icons/011-画幅.svg"
+  },
+  {
+    "index": 12,
+    "menu": "二级菜单 · 主轨",
+    "label": "返回",
+    "rowId": "2:2406",
+    "iconFrameId": "2:2412",
+    "iconNodeId": "2:2413",
+    "originalNodeId": "I0:880;108:2130",
+    "iconPath": "figma-icons/012-返回.svg"
+  },
+  {
+    "index": 13,
+    "menu": "二级菜单 · 主轨",
+    "label": "分割",
+    "rowId": "2:2419",
+    "iconFrameId": "2:2425",
+    "iconNodeId": "2:2426",
+    "originalNodeId": "I0:881;108:2637",
+    "iconPath": "figma-icons/013-分割.svg"
+  },
+  {
+    "index": 14,
+    "menu": "二级菜单 · 主轨",
+    "label": "变速",
+    "rowId": "2:2437",
+    "iconFrameId": "2:2443",
+    "iconNodeId": "2:2444",
+    "originalNodeId": "I0:882;108:2637",
+    "iconPath": "figma-icons/014-变速.svg"
+  },
+  {
+    "index": 15,
+    "menu": "二级菜单 · 主轨",
+    "label": "滤镜调色",
+    "rowId": "2:2449",
+    "iconFrameId": "2:2455",
+    "iconNodeId": "2:2456",
+    "originalNodeId": "I0:883;108:2637",
+    "iconPath": "figma-icons/015-滤镜调色.svg"
+  },
+  {
+    "index": 16,
+    "menu": "二级菜单 · 主轨",
+    "label": "音量",
+    "rowId": "2:2461",
+    "iconFrameId": "2:2467",
+    "iconNodeId": "2:2468",
+    "originalNodeId": "I0:884;108:2637",
+    "iconPath": "figma-icons/016-音量.svg"
+  },
+  {
+    "index": 17,
+    "menu": "二级菜单 · 主轨",
+    "label": "删除",
+    "rowId": "2:2484",
+    "iconFrameId": "2:2490",
+    "iconNodeId": "2:2491",
+    "originalNodeId": "I0:885;108:2637",
+    "iconPath": "figma-icons/017-删除.svg"
+  },
+  {
+    "index": 18,
+    "menu": "二级菜单 · 主轨",
+    "label": "抠像",
+    "rowId": "2:2499",
+    "iconFrameId": "2:2505",
+    "iconNodeId": "2:2506",
+    "originalNodeId": "I0:886;108:2637",
+    "iconPath": "figma-icons/018-抠像.svg"
+  },
+  {
+    "index": 19,
+    "menu": "二级菜单 · 主轨",
+    "label": "色度抠图",
+    "rowId": "2:2522",
+    "iconFrameId": "2:2528",
+    "iconNodeId": "2:2529",
+    "originalNodeId": "I0:887;108:2637",
+    "iconPath": "figma-icons/019-色度抠图.svg"
+  },
+  {
+    "index": 20,
+    "menu": "二级菜单 · 主轨",
+    "label": "切画中画",
+    "rowId": "2:2543",
+    "iconFrameId": "2:2549",
+    "iconNodeId": "2:2550",
+    "originalNodeId": "I0:888;108:2637",
+    "iconPath": "figma-icons/020-切画中画.svg"
+  },
+  {
+    "index": 21,
+    "menu": "二级菜单 · 主轨",
+    "label": "识别字幕",
+    "rowId": "2:2571",
+    "iconFrameId": "2:2577",
+    "iconNodeId": "2:2578",
+    "originalNodeId": "I0:889;108:2637",
+    "iconPath": "figma-icons/021-识别字幕.svg"
+  },
+  {
+    "index": 22,
+    "menu": "二级菜单 · 主轨",
+    "label": "特效",
+    "rowId": "2:2584",
+    "iconFrameId": "2:2590",
+    "iconNodeId": "2:2591",
+    "originalNodeId": "I0:890;108:2637",
+    "iconPath": "figma-icons/022-特效.svg"
+  },
+  {
+    "index": 23,
+    "menu": "二级菜单 · 主轨",
+    "label": "裁剪",
+    "rowId": "2:2597",
+    "iconFrameId": "2:2603",
+    "iconNodeId": "2:2604",
+    "originalNodeId": "I0:891;108:2637",
+    "iconPath": "figma-icons/023-裁剪.svg"
+  },
+  {
+    "index": 24,
+    "menu": "二级菜单 · 主轨",
+    "label": "复制",
+    "rowId": "2:2610",
+    "iconFrameId": "2:2616",
+    "iconNodeId": "2:2617",
+    "originalNodeId": "I0:892;108:2637",
+    "iconPath": "figma-icons/024-复制.svg"
+  },
+  {
+    "index": 25,
+    "menu": "二级菜单 · 主轨",
+    "label": "音频分离",
+    "rowId": "2:2623",
+    "iconFrameId": "2:2629",
+    "iconNodeId": "2:2630",
+    "originalNodeId": "I0:893;108:2637",
+    "iconPath": "figma-icons/025-音频分离.svg"
+  },
+  {
+    "index": 26,
+    "menu": "二级菜单 · 主轨",
+    "label": "剪掉无声",
+    "rowId": "2:2650",
+    "iconFrameId": "2:2656",
+    "iconNodeId": "2:2657",
+    "originalNodeId": "I0:894;108:2637",
+    "iconPath": "figma-icons/026-剪掉无声.svg"
+  },
+  {
+    "index": 27,
+    "menu": "二级菜单 · 主轨",
+    "label": "音频",
+    "rowId": "2:2666",
+    "iconFrameId": "2:2672",
+    "iconNodeId": "2:2673",
+    "originalNodeId": "I0:895;108:2637",
+    "iconPath": "figma-icons/027-音频.svg"
+  },
+  {
+    "index": 28,
+    "menu": "二级菜单 · 主轨",
+    "label": "蒙版",
+    "rowId": "2:2678",
+    "iconFrameId": "2:2684",
+    "iconNodeId": "2:2685",
+    "originalNodeId": "I0:896;108:2637",
+    "iconPath": "figma-icons/028-蒙版.svg"
+  },
+  {
+    "index": 29,
+    "menu": "二级菜单 · 主轨",
+    "label": "帧间曲线",
+    "rowId": "2:2694",
+    "iconFrameId": "2:2700",
+    "iconNodeId": "2:2701",
+    "originalNodeId": "I0:897;108:2637",
+    "iconPath": "figma-icons/029-帧间曲线.svg"
+  },
+  {
+    "index": 30,
+    "menu": "二级菜单 · 主轨",
+    "label": "美颜",
+    "rowId": "2:2708",
+    "iconFrameId": "2:2714",
+    "iconNodeId": "2:2715",
+    "originalNodeId": "I0:898;108:2637",
+    "iconPath": "figma-icons/030-美颜.svg"
+  },
+  {
+    "index": 31,
+    "menu": "二级菜单 · 主轨",
+    "label": "排序",
+    "rowId": "2:2729",
+    "iconFrameId": "2:2735",
+    "iconNodeId": "2:2736",
+    "originalNodeId": "I0:899;108:2637",
+    "iconPath": "figma-icons/031-排序.svg"
+  },
+  {
+    "index": 32,
+    "menu": "二级菜单 · 主轨",
+    "label": "替换",
+    "rowId": "2:2742",
+    "iconFrameId": "2:2748",
+    "iconNodeId": "2:2749",
+    "originalNodeId": "I0:900;108:2637",
+    "iconPath": "figma-icons/032-替换.svg"
+  },
+  {
+    "index": 33,
+    "menu": "二级菜单 · 主轨",
+    "label": "时长截取",
+    "rowId": "2:2755",
+    "iconFrameId": "2:2761",
+    "iconNodeId": "2:2762",
+    "originalNodeId": "I0:901;108:2637",
+    "iconPath": "figma-icons/033-时长截取.svg"
+  },
+  {
+    "index": 34,
+    "menu": "二级菜单 · 主轨",
+    "label": "透明度",
+    "rowId": "2:2776",
+    "iconFrameId": "2:2782",
+    "iconNodeId": "2:2783",
+    "originalNodeId": "I0:902;108:2637",
+    "iconPath": "figma-icons/034-透明度.svg"
+  },
+  {
+    "index": 35,
+    "menu": "二级菜单 · 主轨",
+    "label": "定格",
+    "rowId": "2:2805",
+    "iconFrameId": "2:2811",
+    "iconNodeId": "2:2812",
+    "originalNodeId": "I0:903;108:2637",
+    "iconPath": "figma-icons/035-定格.svg"
+  },
+  {
+    "index": 36,
+    "menu": "二级菜单 · 主轨",
+    "label": "倒放",
+    "rowId": "2:2824",
+    "iconFrameId": "2:2830",
+    "iconNodeId": "2:2831",
+    "originalNodeId": "I0:904;108:2637",
+    "iconPath": "figma-icons/036-倒放.svg"
+  },
+  {
+    "index": 37,
+    "menu": "二级菜单 · 主轨",
+    "label": "撑满画布",
+    "rowId": "2:2839",
+    "iconFrameId": "2:2845",
+    "iconNodeId": "2:2846",
+    "originalNodeId": "I0:905;108:2637",
+    "iconPath": "figma-icons/037-撑满画布.svg"
+  },
+  {
+    "index": 38,
+    "menu": "二级菜单 · 画中画",
+    "label": "返回",
+    "rowId": "2:2858",
+    "iconFrameId": "2:2864",
+    "iconNodeId": "2:2865",
+    "originalNodeId": "I0:913;108:2130",
+    "iconPath": "figma-icons/038-返回.svg"
+  },
+  {
+    "index": 39,
+    "menu": "二级菜单 · 画中画",
+    "label": "分割",
+    "rowId": "2:2871",
+    "iconFrameId": "2:2877",
+    "iconNodeId": "2:2878",
+    "originalNodeId": "I0:914;108:2637",
+    "iconPath": "figma-icons/039-分割.svg"
+  },
+  {
+    "index": 40,
+    "menu": "二级菜单 · 画中画",
+    "label": "变速",
+    "rowId": "2:2889",
+    "iconFrameId": "2:2895",
+    "iconNodeId": "2:2896",
+    "originalNodeId": "I0:915;108:2637",
+    "iconPath": "figma-icons/040-变速.svg"
+  },
+  {
+    "index": 41,
+    "menu": "二级菜单 · 画中画",
+    "label": "滤镜调色",
+    "rowId": "2:2901",
+    "iconFrameId": "2:2907",
+    "iconNodeId": "2:2908",
+    "originalNodeId": "I0:916;108:2637",
+    "iconPath": "figma-icons/041-滤镜调色.svg"
+  },
+  {
+    "index": 42,
+    "menu": "二级菜单 · 画中画",
+    "label": "叠加模式",
+    "rowId": "2:2913",
+    "iconFrameId": "2:2919",
+    "iconNodeId": "2:2920",
+    "originalNodeId": "I0:917;108:2637",
+    "iconPath": "figma-icons/042-叠加模式.svg"
+  },
+  {
+    "index": 43,
+    "menu": "二级菜单 · 画中画",
+    "label": "删除",
+    "rowId": "2:2933",
+    "iconFrameId": "2:2939",
+    "iconNodeId": "2:2940",
+    "originalNodeId": "I0:918;108:2637",
+    "iconPath": "figma-icons/043-删除.svg"
+  },
+  {
+    "index": 44,
+    "menu": "二级菜单 · 画中画",
+    "label": "音量",
+    "rowId": "2:2948",
+    "iconFrameId": "2:2954",
+    "iconNodeId": "2:2955",
+    "originalNodeId": "I0:919;108:2637",
+    "iconPath": "figma-icons/044-音量.svg"
+  },
+  {
+    "index": 45,
+    "menu": "二级菜单 · 画中画",
+    "label": "抠像",
+    "rowId": "2:2971",
+    "iconFrameId": "2:2977",
+    "iconNodeId": "2:2978",
+    "originalNodeId": "I0:920;108:2637",
+    "iconPath": "figma-icons/045-抠像.svg"
+  },
+  {
+    "index": 46,
+    "menu": "二级菜单 · 画中画",
+    "label": "色度抠图",
+    "rowId": "2:2994",
+    "iconFrameId": "2:3000",
+    "iconNodeId": "2:3001",
+    "originalNodeId": "I0:921;108:2637",
+    "iconPath": "figma-icons/046-色度抠图.svg"
+  },
+  {
+    "index": 47,
+    "menu": "二级菜单 · 画中画",
+    "label": "切主轨",
+    "rowId": "2:3015",
+    "iconFrameId": "2:3021",
+    "iconNodeId": "2:3022",
+    "originalNodeId": "I0:922;108:2637",
+    "iconPath": "figma-icons/047-切主轨.svg"
+  },
+  {
+    "index": 48,
+    "menu": "二级菜单 · 画中画",
+    "label": "识别字幕",
+    "rowId": "2:3043",
+    "iconFrameId": "2:3049",
+    "iconNodeId": "2:3050",
+    "originalNodeId": "I0:923;108:2637",
+    "iconPath": "figma-icons/048-识别字幕.svg"
+  },
+  {
+    "index": 49,
+    "menu": "二级菜单 · 画中画",
+    "label": "特效",
+    "rowId": "2:3056",
+    "iconFrameId": "2:3062",
+    "iconNodeId": "2:3063",
+    "originalNodeId": "I0:924;108:2637",
+    "iconPath": "figma-icons/049-特效.svg"
+  },
+  {
+    "index": 50,
+    "menu": "二级菜单 · 画中画",
+    "label": "裁剪",
+    "rowId": "2:3069",
+    "iconFrameId": "2:3075",
+    "iconNodeId": "2:3076",
+    "originalNodeId": "I0:925;108:2637",
+    "iconPath": "figma-icons/050-裁剪.svg"
+  },
+  {
+    "index": 51,
+    "menu": "二级菜单 · 画中画",
+    "label": "复制",
+    "rowId": "2:3082",
+    "iconFrameId": "2:3088",
+    "iconNodeId": "2:3089",
+    "originalNodeId": "I0:926;108:2637",
+    "iconPath": "figma-icons/051-复制.svg"
+  },
+  {
+    "index": 52,
+    "menu": "二级菜单 · 画中画",
+    "label": "音频分离",
+    "rowId": "2:3095",
+    "iconFrameId": "2:3101",
+    "iconNodeId": "2:3102",
+    "originalNodeId": "I0:927;108:2637",
+    "iconPath": "figma-icons/052-音频分离.svg"
+  },
+  {
+    "index": 53,
+    "menu": "二级菜单 · 画中画",
+    "label": "剪掉无声",
+    "rowId": "2:3122",
+    "iconFrameId": "2:3128",
+    "iconNodeId": "2:3129",
+    "originalNodeId": "I0:928;108:2637",
+    "iconPath": "figma-icons/053-剪掉无声.svg"
+  },
+  {
+    "index": 54,
+    "menu": "二级菜单 · 画中画",
+    "label": "音频",
+    "rowId": "2:3138",
+    "iconFrameId": "2:3144",
+    "iconNodeId": "2:3145",
+    "originalNodeId": "I0:929;108:2637",
+    "iconPath": "figma-icons/054-音频.svg"
+  },
+  {
+    "index": 55,
+    "menu": "二级菜单 · 画中画",
+    "label": "蒙版",
+    "rowId": "2:3150",
+    "iconFrameId": "2:3156",
+    "iconNodeId": "2:3157",
+    "originalNodeId": "I0:930;108:2637",
+    "iconPath": "figma-icons/055-蒙版.svg"
+  },
+  {
+    "index": 56,
+    "menu": "二级菜单 · 画中画",
+    "label": "帧间曲线",
+    "rowId": "2:3166",
+    "iconFrameId": "2:3172",
+    "iconNodeId": "2:3173",
+    "originalNodeId": "I0:931;108:2637",
+    "iconPath": "figma-icons/056-帧间曲线.svg"
+  },
+  {
+    "index": 57,
+    "menu": "二级菜单 · 画中画",
+    "label": "美颜",
+    "rowId": "2:3180",
+    "iconFrameId": "2:3186",
+    "iconNodeId": "2:3187",
+    "originalNodeId": "I0:932;108:2637",
+    "iconPath": "figma-icons/057-美颜.svg"
+  },
+  {
+    "index": 58,
+    "menu": "二级菜单 · 画中画",
+    "label": "替换",
+    "rowId": "2:3201",
+    "iconFrameId": "2:3207",
+    "iconNodeId": "2:3208",
+    "originalNodeId": "I0:933;108:2637",
+    "iconPath": "figma-icons/058-替换.svg"
+  },
+  {
+    "index": 59,
+    "menu": "二级菜单 · 画中画",
+    "label": "时长截取",
+    "rowId": "2:3214",
+    "iconFrameId": "2:3220",
+    "iconNodeId": "2:3221",
+    "originalNodeId": "I0:934;108:2637",
+    "iconPath": "figma-icons/059-时长截取.svg"
+  },
+  {
+    "index": 60,
+    "menu": "二级菜单 · 画中画",
+    "label": "透明度",
+    "rowId": "2:3235",
+    "iconFrameId": "2:3241",
+    "iconNodeId": "2:3242",
+    "originalNodeId": "I0:935;108:2637",
+    "iconPath": "figma-icons/060-透明度.svg"
+  },
+  {
+    "index": 61,
+    "menu": "二级菜单 · 画中画",
+    "label": "定格",
+    "rowId": "2:3264",
+    "iconFrameId": "2:3270",
+    "iconNodeId": "2:3271",
+    "originalNodeId": "I0:936;108:2637",
+    "iconPath": "figma-icons/061-定格.svg"
+  },
+  {
+    "index": 62,
+    "menu": "二级菜单 · 画中画",
+    "label": "倒放",
+    "rowId": "2:3283",
+    "iconFrameId": "2:3289",
+    "iconNodeId": "2:3290",
+    "originalNodeId": "I0:937;108:2637",
+    "iconPath": "figma-icons/062-倒放.svg"
+  },
+  {
+    "index": 63,
+    "menu": "二级菜单 · 画中画",
+    "label": "撑满画布",
+    "rowId": "2:3298",
+    "iconFrameId": "2:3304",
+    "iconNodeId": "2:3305",
+    "originalNodeId": "I0:940;108:2637",
+    "iconPath": "figma-icons/063-撑满画布.svg"
+  },
+  {
+    "index": 64,
+    "menu": "二级菜单 · 画中画",
+    "label": "跟踪",
+    "rowId": "2:3317",
+    "iconFrameId": "2:3323",
+    "iconNodeId": "2:3324",
+    "originalNodeId": "I0:941;108:2637",
+    "iconPath": "figma-icons/064-跟踪.svg"
+  },
+  {
+    "index": 65,
+    "menu": "二级菜单 · 贴纸",
+    "label": "返回",
+    "rowId": "2:3342",
+    "iconFrameId": "2:3348",
+    "iconNodeId": "2:3349",
+    "originalNodeId": "I0:947;108:2130",
+    "iconPath": "figma-icons/065-返回.svg"
+  },
+  {
+    "index": 66,
+    "menu": "二级菜单 · 贴纸",
+    "label": "复制",
+    "rowId": "2:3355",
+    "iconFrameId": "2:3361",
+    "iconNodeId": "2:3362",
+    "originalNodeId": "I0:948;108:2637",
+    "iconPath": "figma-icons/066-复制.svg"
+  },
+  {
+    "index": 67,
+    "menu": "二级菜单 · 贴纸",
+    "label": "分割",
+    "rowId": "2:3368",
+    "iconFrameId": "2:3374",
+    "iconNodeId": "2:3375",
+    "originalNodeId": "I0:949;108:2637",
+    "iconPath": "figma-icons/067-分割.svg"
+  },
+  {
+    "index": 68,
+    "menu": "二级菜单 · 贴纸",
+    "label": "动画",
+    "rowId": "2:3386",
+    "iconFrameId": "2:3392",
+    "iconNodeId": "2:3393",
+    "originalNodeId": "I0:950;108:2637",
+    "iconPath": "figma-icons/068-动画.svg"
+  },
+  {
+    "index": 69,
+    "menu": "二级菜单 · 贴纸",
+    "label": "跟踪",
+    "rowId": "2:3404",
+    "iconFrameId": "2:3410",
+    "iconNodeId": "2:3411",
+    "originalNodeId": "I0:951;108:2637",
+    "iconPath": "figma-icons/069-跟踪.svg"
+  },
+  {
+    "index": 70,
+    "menu": "二级菜单 · 贴纸",
+    "label": "删除",
+    "rowId": "2:3429",
+    "iconFrameId": "2:3435",
+    "iconNodeId": "2:3436",
+    "originalNodeId": "I0:952;108:2637",
+    "iconPath": "figma-icons/070-删除.svg"
+  },
+  {
+    "index": 71,
+    "menu": "二级菜单 · 贴纸",
+    "label": "帧间曲线",
+    "rowId": "2:3444",
+    "iconFrameId": "2:3450",
+    "iconNodeId": "2:3451",
+    "originalNodeId": "I0:953;108:2637",
+    "iconPath": "figma-icons/071-帧间曲线.svg"
+  },
+  {
+    "index": 72,
+    "menu": "二级菜单 · 贴纸",
+    "label": "替换",
+    "rowId": "2:3458",
+    "iconFrameId": "2:3464",
+    "iconNodeId": "2:3465",
+    "originalNodeId": "I0:956;108:2637",
+    "iconPath": "figma-icons/072-替换.svg"
+  },
+  {
+    "index": 73,
+    "menu": "二级菜单 · 贴纸",
+    "label": "透明度",
+    "rowId": "2:3471",
+    "iconFrameId": "2:3477",
+    "iconNodeId": "2:3478",
+    "originalNodeId": "I0:957;108:2637",
+    "iconPath": "figma-icons/073-透明度.svg"
+  },
+  {
+    "index": 74,
+    "menu": "二级菜单 · 贴纸",
+    "label": "镜像",
+    "rowId": "2:3500",
+    "iconFrameId": "2:3506",
+    "iconNodeId": "2:3507",
+    "originalNodeId": "I0:958;108:2637",
+    "iconPath": "figma-icons/074-镜像.svg"
+  },
+  {
+    "index": 75,
+    "menu": "二级菜单 · 特效",
+    "label": "返回",
+    "rowId": "2:3517",
+    "iconFrameId": "2:3523",
+    "iconNodeId": "2:3524",
+    "originalNodeId": "I0:964;108:2130",
+    "iconPath": "figma-icons/075-返回.svg"
+  },
+  {
+    "index": 76,
+    "menu": "二级菜单 · 特效",
+    "label": "分割",
+    "rowId": "2:3530",
+    "iconFrameId": "2:3536",
+    "iconNodeId": "2:3537",
+    "originalNodeId": "I0:965;108:2637",
+    "iconPath": "figma-icons/076-分割.svg"
+  },
+  {
+    "index": 77,
+    "menu": "二级菜单 · 特效",
+    "label": "特效参数",
+    "rowId": "2:3548",
+    "iconFrameId": "2:3554",
+    "iconNodeId": "2:3555",
+    "originalNodeId": "I0:966;108:2637",
+    "iconPath": "figma-icons/077-特效参数.svg"
+  },
+  {
+    "index": 78,
+    "menu": "二级菜单 · 特效",
+    "label": "作用对象",
+    "rowId": "2:3561",
+    "iconFrameId": "2:3567",
+    "iconNodeId": "2:3568",
+    "originalNodeId": "I0:967;108:2637",
+    "iconPath": "figma-icons/078-作用对象.svg"
+  },
+  {
+    "index": 79,
+    "menu": "二级菜单 · 特效",
+    "label": "替换",
+    "rowId": "2:3581",
+    "iconFrameId": "2:3587",
+    "iconNodeId": "2:3588",
+    "originalNodeId": "I0:968;108:2637",
+    "iconPath": "figma-icons/079-替换.svg"
+  },
+  {
+    "index": 80,
+    "menu": "二级菜单 · 特效",
+    "label": "删除",
+    "rowId": "2:3594",
+    "iconFrameId": "2:3600",
+    "iconNodeId": "2:3601",
+    "originalNodeId": "I0:969;108:2637",
+    "iconPath": "figma-icons/080-删除.svg"
+  },
+  {
+    "index": 81,
+    "menu": "二级菜单 · 特效",
+    "label": "复制",
+    "rowId": "2:3609",
+    "iconFrameId": "2:3615",
+    "iconNodeId": "2:3616",
+    "originalNodeId": "I0:972;108:2637",
+    "iconPath": "figma-icons/081-复制.svg"
+  },
+  {
+    "index": 82,
+    "menu": "二级菜单 · 滤镜",
+    "label": "返回",
+    "rowId": "2:3622",
+    "iconFrameId": "2:3628",
+    "iconNodeId": "2:3629",
+    "originalNodeId": "I0:978;108:2130",
+    "iconPath": "figma-icons/082-返回.svg"
+  },
+  {
+    "index": 83,
+    "menu": "二级菜单 · 滤镜",
+    "label": "分割",
+    "rowId": "2:3635",
+    "iconFrameId": "2:3641",
+    "iconNodeId": "2:3642",
+    "originalNodeId": "I0:979;108:2637",
+    "iconPath": "figma-icons/083-分割.svg"
+  },
+  {
+    "index": 84,
+    "menu": "二级菜单 · 滤镜",
+    "label": "强度",
+    "rowId": "2:3653",
+    "iconFrameId": "2:3659",
+    "iconNodeId": "2:3660",
+    "originalNodeId": "I0:980;108:2637",
+    "iconPath": "figma-icons/084-强度.svg"
+  },
+  {
+    "index": 85,
+    "menu": "二级菜单 · 滤镜",
+    "label": "作用对象",
+    "rowId": "2:3666",
+    "iconFrameId": "2:3672",
+    "iconNodeId": "2:3673",
+    "originalNodeId": "I0:981;108:2637",
+    "iconPath": "figma-icons/085-作用对象.svg"
+  },
+  {
+    "index": 86,
+    "menu": "二级菜单 · 滤镜",
+    "label": "替换",
+    "rowId": "2:3686",
+    "iconFrameId": "2:3692",
+    "iconNodeId": "2:3693",
+    "originalNodeId": "I0:982;108:2637",
+    "iconPath": "figma-icons/086-替换.svg"
+  },
+  {
+    "index": 87,
+    "menu": "二级菜单 · 滤镜",
+    "label": "删除",
+    "rowId": "2:3699",
+    "iconFrameId": "2:3705",
+    "iconNodeId": "2:3706",
+    "originalNodeId": "I0:983;108:2637",
+    "iconPath": "figma-icons/087-删除.svg"
+  },
+  {
+    "index": 88,
+    "menu": "二级菜单 · 滤镜",
+    "label": "复制",
+    "rowId": "2:3714",
+    "iconFrameId": "2:3720",
+    "iconNodeId": "2:3721",
+    "originalNodeId": "I0:986;108:2637",
+    "iconPath": "figma-icons/088-复制.svg"
+  },
+  {
+    "index": 89,
+    "menu": "二级菜单 · 调色",
+    "label": "返回",
+    "rowId": "2:3727",
+    "iconFrameId": "2:3733",
+    "iconNodeId": "2:3734",
+    "originalNodeId": "I0:992;108:2130",
+    "iconPath": "figma-icons/089-返回.svg"
+  },
+  {
+    "index": 90,
+    "menu": "二级菜单 · 调色",
+    "label": "分割",
+    "rowId": "2:3740",
+    "iconFrameId": "2:3746",
+    "iconNodeId": "2:3747",
+    "originalNodeId": "I0:993;108:2637",
+    "iconPath": "figma-icons/090-分割.svg"
+  },
+  {
+    "index": 91,
+    "menu": "二级菜单 · 调色",
+    "label": "调色参数",
+    "rowId": "2:3758",
+    "iconFrameId": "2:3764",
+    "iconNodeId": "2:3765",
+    "originalNodeId": "I0:994;108:2637",
+    "iconPath": "figma-icons/091-调色参数.svg"
+  },
+  {
+    "index": 92,
+    "menu": "二级菜单 · 调色",
+    "label": "作用对象",
+    "rowId": "2:3771",
+    "iconFrameId": "2:3777",
+    "iconNodeId": "2:3778",
+    "originalNodeId": "I0:995;108:2637",
+    "iconPath": "figma-icons/092-作用对象.svg"
+  },
+  {
+    "index": 93,
+    "menu": "二级菜单 · 调色",
+    "label": "复制",
+    "rowId": "2:3791",
+    "iconFrameId": "2:3797",
+    "iconNodeId": "2:3798",
+    "originalNodeId": "I0:996;108:2637",
+    "iconPath": "figma-icons/093-复制.svg"
+  },
+  {
+    "index": 94,
+    "menu": "二级菜单 · 调色",
+    "label": "删除",
+    "rowId": "2:3804",
+    "iconFrameId": "2:3810",
+    "iconNodeId": "2:3811",
+    "originalNodeId": "I0:997;108:2637",
+    "iconPath": "figma-icons/094-删除.svg"
+  },
+  {
+    "index": 95,
+    "menu": "二级菜单 · 音乐",
+    "label": "返回",
+    "rowId": "2:3819",
+    "iconFrameId": "2:3825",
+    "iconNodeId": "2:3826",
+    "originalNodeId": "I0:1005;108:2130",
+    "iconPath": "figma-icons/095-返回.svg"
+  },
+  {
+    "index": 96,
+    "menu": "二级菜单 · 音乐",
+    "label": "分割",
+    "rowId": "2:3832",
+    "iconFrameId": "2:3838",
+    "iconNodeId": "2:3839",
+    "originalNodeId": "I0:1006;108:2637",
+    "iconPath": "figma-icons/096-分割.svg"
+  },
+  {
+    "index": 97,
+    "menu": "二级菜单 · 音乐",
+    "label": "音量",
+    "rowId": "2:3850",
+    "iconFrameId": "2:3856",
+    "iconNodeId": "2:3857",
+    "originalNodeId": "I0:1007;108:2637",
+    "iconPath": "figma-icons/097-音量.svg"
+  },
+  {
+    "index": 98,
+    "menu": "二级菜单 · 音乐",
+    "label": "淡入淡出",
+    "rowId": "2:3873",
+    "iconFrameId": "2:3879",
+    "iconNodeId": "2:3880",
+    "originalNodeId": "I0:1008;108:2637",
+    "iconPath": "figma-icons/098-淡入淡出.svg"
+  },
+  {
+    "index": 99,
+    "menu": "二级菜单 · 音乐",
+    "label": "歌词",
+    "rowId": "2:3900",
+    "iconFrameId": "2:3906",
+    "iconNodeId": "2:3907",
+    "originalNodeId": "I0:1009;108:2637",
+    "iconPath": "figma-icons/099-歌词.svg"
+  },
+  {
+    "index": 100,
+    "menu": "二级菜单 · 音乐",
+    "label": "删除",
+    "rowId": "2:3923",
+    "iconFrameId": "2:3929",
+    "iconNodeId": "2:3930",
+    "originalNodeId": "I0:1010;108:2637",
+    "iconPath": "figma-icons/100-删除.svg"
+  },
+  {
+    "index": 101,
+    "menu": "二级菜单 · 音乐",
+    "label": "卡点",
+    "rowId": "2:3938",
+    "iconFrameId": "2:3944",
+    "iconNodeId": "2:3945",
+    "originalNodeId": "I0:1011;108:2637",
+    "iconPath": "figma-icons/101-卡点.svg"
+  },
+  {
+    "index": 102,
+    "menu": "二级菜单 · 音乐",
+    "label": "时长截取",
+    "rowId": "2:3955",
+    "iconFrameId": "2:3961",
+    "iconNodeId": "2:3962",
+    "originalNodeId": "I0:1012;108:2637",
+    "iconPath": "figma-icons/102-时长截取.svg"
+  },
+  {
+    "index": 103,
+    "menu": "二级菜单 · 音乐",
+    "label": "变速",
+    "rowId": "2:3976",
+    "iconFrameId": "2:3982",
+    "iconNodeId": "2:3983",
+    "originalNodeId": "I0:1013;108:2637",
+    "iconPath": "figma-icons/103-变速.svg"
+  },
+  {
+    "index": 104,
+    "menu": "二级菜单 · 音乐",
+    "label": "重复",
+    "rowId": "2:3988",
+    "iconFrameId": "2:3994",
+    "iconNodeId": "2:3995",
+    "originalNodeId": "I0:1014;108:2637",
+    "iconPath": "figma-icons/104-重复.svg"
+  },
+  {
+    "index": 105,
+    "menu": "二级菜单 · 音乐",
+    "label": "音质增强",
+    "rowId": "2:4001",
+    "iconFrameId": "2:4007",
+    "iconNodeId": "2:4008",
+    "originalNodeId": "I0:1015;108:2637",
+    "iconPath": "figma-icons/105-音质增强.svg"
+  },
+  {
+    "index": 106,
+    "menu": "二级菜单 · 音乐",
+    "label": "替换",
+    "rowId": "2:4031",
+    "iconFrameId": "2:4037",
+    "iconNodeId": "2:4038",
+    "originalNodeId": "I0:1016;108:2637",
+    "iconPath": "figma-icons/106-替换.svg"
+  },
+  {
+    "index": 107,
+    "menu": "二级菜单 · 音效",
+    "label": "返回",
+    "rowId": "2:4044",
+    "iconFrameId": "2:4050",
+    "iconNodeId": "2:4051",
+    "originalNodeId": "I0:1022;108:2130",
+    "iconPath": "figma-icons/107-返回.svg"
+  },
+  {
+    "index": 108,
+    "menu": "二级菜单 · 音效",
+    "label": "分割",
+    "rowId": "2:4057",
+    "iconFrameId": "2:4063",
+    "iconNodeId": "2:4064",
+    "originalNodeId": "I0:1023;108:2637",
+    "iconPath": "figma-icons/108-分割.svg"
+  },
+  {
+    "index": 109,
+    "menu": "二级菜单 · 音效",
+    "label": "音量",
+    "rowId": "2:4075",
+    "iconFrameId": "2:4081",
+    "iconNodeId": "2:4082",
+    "originalNodeId": "I0:1024;108:2637",
+    "iconPath": "figma-icons/109-音量.svg"
+  },
+  {
+    "index": 110,
+    "menu": "二级菜单 · 音效",
+    "label": "淡入淡出",
+    "rowId": "2:4098",
+    "iconFrameId": "2:4104",
+    "iconNodeId": "2:4105",
+    "originalNodeId": "I0:1025;108:2637",
+    "iconPath": "figma-icons/110-淡入淡出.svg"
+  },
+  {
+    "index": 111,
+    "menu": "二级菜单 · 音效",
+    "label": "变速",
+    "rowId": "2:4125",
+    "iconFrameId": "2:4131",
+    "iconNodeId": "2:4132",
+    "originalNodeId": "I0:1026;108:2637",
+    "iconPath": "figma-icons/111-变速.svg"
+  },
+  {
+    "index": 112,
+    "menu": "二级菜单 · 音效",
+    "label": "删除",
+    "rowId": "2:4137",
+    "iconFrameId": "2:4143",
+    "iconNodeId": "2:4144",
+    "originalNodeId": "I0:1027;108:2637",
+    "iconPath": "figma-icons/112-删除.svg"
+  },
+  {
+    "index": 113,
+    "menu": "二级菜单 · 音效",
+    "label": "重复",
+    "rowId": "2:4152",
+    "iconFrameId": "2:4158",
+    "iconNodeId": "2:4159",
+    "originalNodeId": "I0:1028;108:2637",
+    "iconPath": "figma-icons/113-重复.svg"
+  },
+  {
+    "index": 114,
+    "menu": "二级菜单 · 音效",
+    "label": "音质增强",
+    "rowId": "2:4165",
+    "iconFrameId": "2:4171",
+    "iconNodeId": "2:4172",
+    "originalNodeId": "I0:1029;108:2637",
+    "iconPath": "figma-icons/114-音质增强.svg"
+  },
+  {
+    "index": 115,
+    "menu": "二级菜单 · 音效",
+    "label": "替换",
+    "rowId": "2:4195",
+    "iconFrameId": "2:4201",
+    "iconNodeId": "2:4202",
+    "originalNodeId": "I0:1030;108:2637",
+    "iconPath": "figma-icons/115-替换.svg"
+  },
+  {
+    "index": 116,
+    "menu": "二级菜单 · 录音",
+    "label": "返回",
+    "rowId": "2:4208",
+    "iconFrameId": "2:4214",
+    "iconNodeId": "2:4215",
+    "originalNodeId": "I0:1036;108:2130",
+    "iconPath": "figma-icons/116-返回.svg"
+  },
+  {
+    "index": 117,
+    "menu": "二级菜单 · 录音",
+    "label": "分割",
+    "rowId": "2:4221",
+    "iconFrameId": "2:4227",
+    "iconNodeId": "2:4228",
+    "originalNodeId": "I0:1037;108:2637",
+    "iconPath": "figma-icons/117-分割.svg"
+  },
+  {
+    "index": 118,
+    "menu": "二级菜单 · 录音",
+    "label": "音量",
+    "rowId": "2:4239",
+    "iconFrameId": "2:4245",
+    "iconNodeId": "2:4246",
+    "originalNodeId": "I0:1038;108:2637",
+    "iconPath": "figma-icons/118-音量.svg"
+  },
+  {
+    "index": 119,
+    "menu": "二级菜单 · 录音",
+    "label": "淡入淡出",
+    "rowId": "2:4262",
+    "iconFrameId": "2:4268",
+    "iconNodeId": "2:4269",
+    "originalNodeId": "I0:1039;108:2637",
+    "iconPath": "figma-icons/119-淡入淡出.svg"
+  },
+  {
+    "index": 120,
+    "menu": "二级菜单 · 录音",
+    "label": "识别字幕",
+    "rowId": "2:4289",
+    "iconFrameId": "2:4295",
+    "iconNodeId": "2:4296",
+    "originalNodeId": "I0:1040;108:2637",
+    "iconPath": "figma-icons/120-识别字幕.svg"
+  },
+  {
+    "index": 121,
+    "menu": "二级菜单 · 录音",
+    "label": "删除",
+    "rowId": "2:4302",
+    "iconFrameId": "2:4308",
+    "iconNodeId": "2:4309",
+    "originalNodeId": "I0:1041;108:2637",
+    "iconPath": "figma-icons/121-删除.svg"
+  },
+  {
+    "index": 122,
+    "menu": "二级菜单 · 录音",
+    "label": "变速",
+    "rowId": "2:4317",
+    "iconFrameId": "2:4323",
+    "iconNodeId": "2:4324",
+    "originalNodeId": "I0:1042;108:2637",
+    "iconPath": "figma-icons/122-变速.svg"
+  },
+  {
+    "index": 123,
+    "menu": "二级菜单 · 录音",
+    "label": "重复",
+    "rowId": "2:4329",
+    "iconFrameId": "2:4335",
+    "iconNodeId": "2:4336",
+    "originalNodeId": "I0:1043;108:2637",
+    "iconPath": "figma-icons/123-重复.svg"
+  },
+  {
+    "index": 124,
+    "menu": "二级菜单 · 录音",
+    "label": "剪掉无声",
+    "rowId": "2:4342",
+    "iconFrameId": "2:4348",
+    "iconNodeId": "2:4349",
+    "originalNodeId": "I0:1044;108:2637",
+    "iconPath": "figma-icons/124-剪掉无声.svg"
+  },
+  {
+    "index": 125,
+    "menu": "二级菜单 · 录音",
+    "label": "音质增强",
+    "rowId": "2:4358",
+    "iconFrameId": "2:4364",
+    "iconNodeId": "2:4365",
+    "originalNodeId": "I0:1045;108:2637",
+    "iconPath": "figma-icons/125-音质增强.svg"
+  },
+  {
+    "index": 126,
+    "menu": "二级菜单 · 录音",
+    "label": "时长截取",
+    "rowId": "2:4388",
+    "iconFrameId": "2:4394",
+    "iconNodeId": "2:4395",
+    "originalNodeId": "I0:1046;108:2637",
+    "iconPath": "figma-icons/126-时长截取.svg"
+  },
+  {
+    "index": 127,
+    "menu": "二级菜单 · 普通文字 TTS 音频",
+    "label": "返回",
+    "rowId": "2:4409",
+    "iconFrameId": "2:4415",
+    "iconNodeId": "2:4416",
+    "originalNodeId": "I0:1052;108:2130",
+    "iconPath": "figma-icons/127-返回.svg"
+  },
+  {
+    "index": 128,
+    "menu": "二级菜单 · 普通文字 TTS 音频",
+    "label": "分割",
+    "rowId": "2:4422",
+    "iconFrameId": "2:4428",
+    "iconNodeId": "2:4429",
+    "originalNodeId": "I0:1053;108:2637",
+    "iconPath": "figma-icons/128-分割.svg"
+  },
+  {
+    "index": 129,
+    "menu": "二级菜单 · 普通文字 TTS 音频",
+    "label": "音量",
+    "rowId": "2:4440",
+    "iconFrameId": "2:4446",
+    "iconNodeId": "2:4447",
+    "originalNodeId": "I0:1054;108:2637",
+    "iconPath": "figma-icons/129-音量.svg"
+  },
+  {
+    "index": 130,
+    "menu": "二级菜单 · 普通文字 TTS 音频",
+    "label": "变速",
+    "rowId": "2:4463",
+    "iconFrameId": "2:4469",
+    "iconNodeId": "2:4470",
+    "originalNodeId": "I0:1055;108:2637",
+    "iconPath": "figma-icons/130-变速.svg"
+  },
+  {
+    "index": 131,
+    "menu": "二级菜单 · 普通文字 TTS 音频",
+    "label": "编辑配音",
+    "rowId": "2:4475",
+    "iconFrameId": "2:4481",
+    "iconNodeId": "2:4482",
+    "originalNodeId": "I0:1056;108:2637",
+    "iconPath": "figma-icons/131-编辑配音.svg"
+  },
+  {
+    "index": 132,
+    "menu": "二级菜单 · 普通文字 TTS 音频",
+    "label": "删除",
+    "rowId": "2:4488",
+    "iconFrameId": "2:4494",
+    "iconNodeId": "2:4495",
+    "originalNodeId": "I0:1057;108:2637",
+    "iconPath": "figma-icons/132-删除.svg"
+  },
+  {
+    "index": 133,
+    "menu": "二级菜单 · AI 配音音频",
+    "label": "返回",
+    "rowId": "2:4503",
+    "iconFrameId": "2:4509",
+    "iconNodeId": "2:4510",
+    "originalNodeId": "I0:1063;108:2130",
+    "iconPath": "figma-icons/133-返回.svg"
+  },
+  {
+    "index": 134,
+    "menu": "二级菜单 · AI 配音音频",
+    "label": "分割",
+    "rowId": "2:4516",
+    "iconFrameId": "2:4522",
+    "iconNodeId": "2:4523",
+    "originalNodeId": "I0:1064;108:2637",
+    "iconPath": "figma-icons/134-分割.svg"
+  },
+  {
+    "index": 135,
+    "menu": "二级菜单 · AI 配音音频",
+    "label": "音量",
+    "rowId": "2:4534",
+    "iconFrameId": "2:4540",
+    "iconNodeId": "2:4541",
+    "originalNodeId": "I0:1065;108:2637",
+    "iconPath": "figma-icons/135-音量.svg"
+  },
+  {
+    "index": 136,
+    "menu": "二级菜单 · AI 配音音频",
+    "label": "变速",
+    "rowId": "2:4557",
+    "iconFrameId": "2:4563",
+    "iconNodeId": "2:4564",
+    "originalNodeId": "I0:1066;108:2637",
+    "iconPath": "figma-icons/136-变速.svg"
+  },
+  {
+    "index": 137,
+    "menu": "二级菜单 · AI 配音音频",
+    "label": "换配音",
+    "rowId": "2:4569",
+    "iconFrameId": "2:4575",
+    "iconNodeId": "2:4576",
+    "originalNodeId": "I0:1067;108:2637",
+    "iconPath": "figma-icons/137-换配音.svg"
+  },
+  {
+    "index": 138,
+    "menu": "二级菜单 · AI 配音音频",
+    "label": "删除",
+    "rowId": "2:4582",
+    "iconFrameId": "2:4588",
+    "iconNodeId": "2:4589",
+    "originalNodeId": "I0:1068;108:2637",
+    "iconPath": "figma-icons/138-删除.svg"
+  },
+  {
+    "index": 139,
+    "menu": "二级菜单 · 文字",
+    "label": "返回",
+    "rowId": "2:4597",
+    "iconFrameId": "2:4603",
+    "iconNodeId": "2:4604",
+    "originalNodeId": "I0:1074;108:2130",
+    "iconPath": "figma-icons/139-返回.svg"
+  },
+  {
+    "index": 140,
+    "menu": "二级菜单 · 文字",
+    "label": "编辑文案",
+    "rowId": "2:4610",
+    "iconFrameId": "2:4616",
+    "iconNodeId": "2:4617",
+    "originalNodeId": "I0:1075;108:2637",
+    "iconPath": "figma-icons/140-编辑文案.svg"
+  },
+  {
+    "index": 141,
+    "menu": "二级菜单 · 文字",
+    "label": "样式",
+    "rowId": "2:4627",
+    "iconFrameId": "2:4633",
+    "iconNodeId": "2:4634",
+    "originalNodeId": "I0:1076;108:2637",
+    "iconPath": "figma-icons/141-样式.svg"
+  },
+  {
+    "index": 142,
+    "menu": "二级菜单 · 文字",
+    "label": "配音",
+    "rowId": "2:4640",
+    "iconFrameId": "2:4646",
+    "iconNodeId": "2:4647",
+    "originalNodeId": "I0:1077;108:2637",
+    "iconPath": "figma-icons/142-配音.svg"
+  },
+  {
+    "index": 143,
+    "menu": "二级菜单 · 文字",
+    "label": "分割",
+    "rowId": "2:4653",
+    "iconFrameId": "2:4659",
+    "iconNodeId": "2:4660",
+    "originalNodeId": "I0:1078;108:2637",
+    "iconPath": "figma-icons/143-分割.svg"
+  },
+  {
+    "index": 144,
+    "menu": "二级菜单 · 文字",
+    "label": "删除",
+    "rowId": "2:4671",
+    "iconFrameId": "2:4677",
+    "iconNodeId": "2:4678",
+    "originalNodeId": "I0:1079;108:2637",
+    "iconPath": "figma-icons/144-删除.svg"
+  },
+  {
+    "index": 145,
+    "menu": "二级菜单 · 文字",
+    "label": "划重点",
+    "rowId": "2:4686",
+    "iconFrameId": "2:4692",
+    "iconNodeId": "2:4693",
+    "originalNodeId": "I0:1080;108:2637",
+    "iconPath": "figma-icons/145-划重点.svg"
+  },
+  {
+    "index": 146,
+    "menu": "二级菜单 · 文字",
+    "label": "分句",
+    "rowId": "2:4711",
+    "iconFrameId": "2:4717",
+    "iconNodeId": "2:4718",
+    "originalNodeId": "I0:1081;108:2637",
+    "iconPath": "figma-icons/146-分句.svg"
+  },
+  {
+    "index": 147,
+    "menu": "二级菜单 · 文字",
+    "label": "动画",
+    "rowId": "2:4723",
+    "iconFrameId": "2:4729",
+    "iconNodeId": "2:4730",
+    "originalNodeId": "I0:1082;108:2637",
+    "iconPath": "figma-icons/147-动画.svg"
+  },
+  {
+    "index": 148,
+    "menu": "二级菜单 · 文字",
+    "label": "复制",
+    "rowId": "2:4741",
+    "iconFrameId": "2:4747",
+    "iconNodeId": "2:4748",
+    "originalNodeId": "I0:1083;108:2637",
+    "iconPath": "figma-icons/148-复制.svg"
+  },
+  {
+    "index": 149,
+    "menu": "二级菜单 · 文字",
+    "label": "帧间曲线",
+    "rowId": "2:4754",
+    "iconFrameId": "2:4760",
+    "iconNodeId": "2:4761",
+    "originalNodeId": "I0:1084;108:2637",
+    "iconPath": "figma-icons/149-帧间曲线.svg"
+  },
+  {
+    "index": 150,
+    "menu": "二级菜单 · 文字",
+    "label": "透明度",
+    "rowId": "2:4768",
+    "iconFrameId": "2:4774",
+    "iconNodeId": "2:4775",
+    "originalNodeId": "I0:1085;108:2637",
+    "iconPath": "figma-icons/150-透明度.svg"
+  },
+  {
+    "index": 151,
+    "menu": "二级菜单 · 文字",
+    "label": "跟踪",
+    "rowId": "2:4797",
+    "iconFrameId": "2:4803",
+    "iconNodeId": "2:4804",
+    "originalNodeId": "I0:1086;108:2637",
+    "iconPath": "figma-icons/151-跟踪.svg"
+  },
+  {
+    "index": 152,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "返回",
+    "rowId": "2:4822",
+    "iconFrameId": "2:4828",
+    "iconNodeId": "2:4829",
+    "originalNodeId": "I0:1092;108:2130",
+    "iconPath": "figma-icons/152-返回.svg"
+  },
+  {
+    "index": 153,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "批量编辑",
+    "rowId": "2:4835",
+    "iconFrameId": "2:4841",
+    "iconNodeId": "2:4842",
+    "originalNodeId": "I0:1093;108:2637",
+    "iconPath": "figma-icons/153-批量编辑.svg"
+  },
+  {
+    "index": 154,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "样式",
+    "rowId": "2:4854",
+    "iconFrameId": "2:4860",
+    "iconNodeId": "2:4861",
+    "originalNodeId": "I0:1094;108:2637",
+    "iconPath": "figma-icons/154-样式.svg"
+  },
+  {
+    "index": 155,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "划重点",
+    "rowId": "2:4867",
+    "iconFrameId": "2:4873",
+    "iconNodeId": "2:4874",
+    "originalNodeId": "I0:1095;108:2637",
+    "iconPath": "figma-icons/155-划重点.svg"
+  },
+  {
+    "index": 156,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "分句",
+    "rowId": "2:4892",
+    "iconFrameId": "2:4898",
+    "iconNodeId": "2:4899",
+    "originalNodeId": "I0:1096;108:2637",
+    "iconPath": "figma-icons/156-分句.svg"
+  },
+  {
+    "index": 157,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "删除",
+    "rowId": "2:4904",
+    "iconFrameId": "2:4910",
+    "iconNodeId": "2:4911",
+    "originalNodeId": "I0:1097;108:2637",
+    "iconPath": "figma-icons/157-删除.svg"
+  },
+  {
+    "index": 158,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "清空",
+    "rowId": "2:4919",
+    "iconFrameId": "2:4925",
+    "iconNodeId": "2:4926",
+    "originalNodeId": "I0:1098;108:2637",
+    "iconPath": "figma-icons/158-清空.svg"
+  },
+  {
+    "index": 159,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "动画",
+    "rowId": "2:4944",
+    "iconFrameId": "2:4950",
+    "iconNodeId": "2:4951",
+    "originalNodeId": "I0:1099;108:2637",
+    "iconPath": "figma-icons/159-动画.svg"
+  },
+  {
+    "index": 160,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "双语字幕",
+    "rowId": "2:4962",
+    "iconFrameId": "2:4968",
+    "iconNodeId": "2:4969",
+    "originalNodeId": "I0:1100;108:2637",
+    "iconPath": "figma-icons/160-双语字幕.svg"
+  },
+  {
+    "index": 161,
+    "menu": "二级菜单 · 识别出的字幕",
+    "label": "透明度",
+    "rowId": "2:4983",
+    "iconFrameId": "2:4989",
+    "iconNodeId": "2:4990",
+    "originalNodeId": "I0:1101;108:2637",
+    "iconPath": "figma-icons/161-透明度.svg"
+  },
+  {
+    "index": 162,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "返回",
+    "rowId": "2:5012",
+    "iconFrameId": "2:5018",
+    "iconNodeId": "2:5019",
+    "originalNodeId": "I0:1107;108:2130",
+    "iconPath": "figma-icons/162-返回.svg"
+  },
+  {
+    "index": 163,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "编辑文案",
+    "rowId": "2:5025",
+    "iconFrameId": "2:5031",
+    "iconNodeId": "2:5032",
+    "originalNodeId": "I0:1108;108:2637",
+    "iconPath": "figma-icons/163-编辑文案.svg"
+  },
+  {
+    "index": 164,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "样式",
+    "rowId": "2:5042",
+    "iconFrameId": "2:5048",
+    "iconNodeId": "2:5049",
+    "originalNodeId": "I0:1109;108:2637",
+    "iconPath": "figma-icons/164-样式.svg"
+  },
+  {
+    "index": 165,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "划重点",
+    "rowId": "2:5055",
+    "iconFrameId": "2:5061",
+    "iconNodeId": "2:5062",
+    "originalNodeId": "I0:1110;108:2637",
+    "iconPath": "figma-icons/165-划重点.svg"
+  },
+  {
+    "index": 166,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "分句",
+    "rowId": "2:5080",
+    "iconFrameId": "2:5086",
+    "iconNodeId": "2:5087",
+    "originalNodeId": "I0:1111;108:2637",
+    "iconPath": "figma-icons/166-分句.svg"
+  },
+  {
+    "index": 167,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "删除",
+    "rowId": "2:5092",
+    "iconFrameId": "2:5098",
+    "iconNodeId": "2:5099",
+    "originalNodeId": "I0:1112;108:2637",
+    "iconPath": "figma-icons/167-删除.svg"
+  },
+  {
+    "index": 168,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "清空",
+    "rowId": "2:5107",
+    "iconFrameId": "2:5113",
+    "iconNodeId": "2:5114",
+    "originalNodeId": "I0:1113;108:2637",
+    "iconPath": "figma-icons/168-清空.svg"
+  },
+  {
+    "index": 169,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "动画",
+    "rowId": "2:5132",
+    "iconFrameId": "2:5138",
+    "iconNodeId": "2:5139",
+    "originalNodeId": "I0:1114;108:2637",
+    "iconPath": "figma-icons/169-动画.svg"
+  },
+  {
+    "index": 170,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "双语字幕",
+    "rowId": "2:5150",
+    "iconFrameId": "2:5156",
+    "iconNodeId": "2:5157",
+    "originalNodeId": "I0:1115;108:2637",
+    "iconPath": "figma-icons/170-双语字幕.svg"
+  },
+  {
+    "index": 171,
+    "menu": "二级菜单 · AI 配音出的字幕",
+    "label": "透明度",
+    "rowId": "2:5171",
+    "iconFrameId": "2:5177",
+    "iconNodeId": "2:5178",
+    "originalNodeId": "I0:1116;108:2637",
+    "iconPath": "figma-icons/171-透明度.svg"
+  },
+  {
+    "index": 172,
+    "menu": "二级菜单 · 翻译出的字幕",
+    "label": "返回",
+    "rowId": "2:5200",
+    "iconFrameId": "2:5206",
+    "iconNodeId": "2:5207",
+    "originalNodeId": "I0:1122;108:2130",
+    "iconPath": "figma-icons/172-返回.svg"
+  },
+  {
+    "index": 173,
+    "menu": "二级菜单 · 翻译出的字幕",
+    "label": "编辑文案",
+    "rowId": "2:5213",
+    "iconFrameId": "2:5219",
+    "iconNodeId": "2:5220",
+    "originalNodeId": "I0:1123;108:2637",
+    "iconPath": "figma-icons/173-编辑文案.svg"
+  },
+  {
+    "index": 174,
+    "menu": "二级菜单 · 翻译出的字幕",
+    "label": "样式",
+    "rowId": "2:5230",
+    "iconFrameId": "2:5236",
+    "iconNodeId": "2:5237",
+    "originalNodeId": "I0:1124;108:2637",
+    "iconPath": "figma-icons/174-样式.svg"
+  },
+  {
+    "index": 175,
+    "menu": "二级菜单 · 翻译出的字幕",
+    "label": "划重点",
+    "rowId": "2:5243",
+    "iconFrameId": "2:5249",
+    "iconNodeId": "2:5250",
+    "originalNodeId": "I0:1125;108:2637",
+    "iconPath": "figma-icons/175-划重点.svg"
+  },
+  {
+    "index": 176,
+    "menu": "二级菜单 · 翻译出的字幕",
+    "label": "清空",
+    "rowId": "2:5268",
+    "iconFrameId": "2:5274",
+    "iconNodeId": "2:5275",
+    "originalNodeId": "I0:1126;108:2637",
+    "iconPath": "figma-icons/176-清空.svg"
+  },
+  {
+    "index": 177,
+    "menu": "二级菜单 · 翻译出的字幕",
+    "label": "删除",
+    "rowId": "2:5293",
+    "iconFrameId": "2:5299",
+    "iconNodeId": "2:5300",
+    "originalNodeId": "I0:1127;108:2637",
+    "iconPath": "figma-icons/177-删除.svg"
+  },
+  {
+    "index": 178,
+    "menu": "二级菜单 · 翻译出的字幕",
+    "label": "动画",
+    "rowId": "2:5308",
+    "iconFrameId": "2:5314",
+    "iconNodeId": "2:5315",
+    "originalNodeId": "I0:1128;108:2637",
+    "iconPath": "figma-icons/178-动画.svg"
+  },
+  {
+    "index": 179,
+    "menu": "二级菜单 · 翻译出的字幕",
+    "label": "透明度",
+    "rowId": "2:5326",
+    "iconFrameId": "2:5332",
+    "iconNodeId": "2:5333",
+    "originalNodeId": "I0:1129;108:2637",
+    "iconPath": "figma-icons/179-透明度.svg"
+  },
+  {
+    "index": 180,
+    "menu": "二级菜单 · 歌词",
+    "label": "返回",
+    "rowId": "2:5355",
+    "iconFrameId": "2:5361",
+    "iconNodeId": "2:5362",
+    "originalNodeId": "I0:1135;108:2130",
+    "iconPath": "figma-icons/180-返回.svg"
+  },
+  {
+    "index": 181,
+    "menu": "二级菜单 · 歌词",
+    "label": "编辑歌词",
+    "rowId": "2:5368",
+    "iconFrameId": "2:5374",
+    "iconNodeId": "2:5375",
+    "originalNodeId": "I0:1136;108:2637",
+    "iconPath": "figma-icons/181-编辑歌词.svg"
+  },
+  {
+    "index": 182,
+    "menu": "二级菜单 · 歌词",
+    "label": "样式",
+    "rowId": "2:5385",
+    "iconFrameId": "2:5391",
+    "iconNodeId": "2:5392",
+    "originalNodeId": "I0:1137;108:2637",
+    "iconPath": "figma-icons/182-样式.svg"
+  },
+  {
+    "index": 183,
+    "menu": "二级菜单 · 歌词",
+    "label": "分句",
+    "rowId": "2:5398",
+    "iconFrameId": "2:5404",
+    "iconNodeId": "2:5405",
+    "originalNodeId": "I0:1138;108:2637",
+    "iconPath": "figma-icons/183-分句.svg"
+  },
+  {
+    "index": 184,
+    "menu": "二级菜单 · 歌词",
+    "label": "清空",
+    "rowId": "2:5410",
+    "iconFrameId": "2:5416",
+    "iconNodeId": "2:5417",
+    "originalNodeId": "I0:1139;108:2637",
+    "iconPath": "figma-icons/184-清空.svg"
+  },
+  {
+    "index": 185,
+    "menu": "二级菜单 · 歌词",
+    "label": "删除",
+    "rowId": "2:5435",
+    "iconFrameId": "2:5441",
+    "iconNodeId": "2:5442",
+    "originalNodeId": "I0:1140;108:2637",
+    "iconPath": "figma-icons/185-删除.svg"
+  },
+  {
+    "index": 186,
+    "menu": "二级菜单 · 歌词",
+    "label": "动画",
+    "rowId": "2:5450",
+    "iconFrameId": "2:5456",
+    "iconNodeId": "2:5457",
+    "originalNodeId": "I0:1141;108:2637",
+    "iconPath": "figma-icons/186-动画.svg"
+  },
+  {
+    "index": 187,
+    "menu": "二级菜单 · 歌词",
+    "label": "透明度",
+    "rowId": "2:5468",
+    "iconFrameId": "2:5474",
+    "iconNodeId": "2:5475",
+    "originalNodeId": "I0:1142;108:2637",
+    "iconPath": "figma-icons/187-透明度.svg"
+  }
+]

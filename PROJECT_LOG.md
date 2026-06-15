@@ -1,0 +1,279 @@
+# Component Library Preview Log
+
+## 2026-06-14
+
+- Updated `outputs/component-library-overview.html` to map toolbar icons by visible canvas output, not Figma sidebar or component names.
+- Extracted menu item order from Figma using visible `TEXT.characters` and absolute positioning. This corrected several stale/manual lists:
+  - `edit-video` and `edit-image`: 24 visible items each.
+  - `sticker`: 9 visible items.
+  - `effect` and `filter`: 6 visible items each.
+  - `pip-video`: includes `切主轨`, `时长截取`, `撑满画布`, and `定格`.
+- Added `data-menu-key` to each menu bar and split icon resolution into:
+  - `exactMenuIconMap`: exported SVGs verified for a specific menu context.
+  - `fallbackMenuIconMap`: temporary placeholders for labels not yet exported.
+- Removed global exact mapping for repeated labels such as `动画`, `删除`, `替换`, `透明度`, and `镜像` so exact sticker icons do not leak into other menus.
+- Browser verification:
+  - All menu bars render the same number of entries as declared.
+  - Page width remains stable with long horizontal menu bars.
+  - Current verified exact SVG coverage: first-level core icons and selected sticker icons.
+- Note: Browser comment overlay can block automated clicks inside the in-app browser. The page DOM and CSS are not the cause.
+- Added `outputs/icon-mapping-table.html` as a separate review table for icon-text mapping. It lists 158 rows with menu context, visible label, current icon preview, path, and audit status.
+- Replaced the local icon review table with the user's Figma icon reference table:
+  - Source Figma file: `0tRlXF7JM77h1F7B60fjo6`
+  - Source node: `2:2233`
+  - Local data: `outputs/figma-icon-reference-rows.json`
+  - Local table: `outputs/icon-mapping-table.html`
+  - Scope: 187 rows across 17 menu groups, including Figma row IDs, icon clone node IDs, and original icon node IDs.
+  - The table now reads JSON and marks rows as `待导出` until corresponding SVG files exist in `outputs/figma-icons/`.
+  - First-level icon export was tested successfully from Figma via `exportAsync({ format: "SVG" })`; continue writing SVGs in batches to avoid oversized tool output and copy errors.
+- Updated `outputs/component-library-overview.html` to resolve menu icons from `outputs/figma-icon-reference-rows.json` first, using the visible menu key + visible label as the matching contract.
+  - Added context aliases for legacy labels, such as `不透明度` -> `透明度`, and `滤镜` / `调色` -> `滤镜调色` in main-track / picture-in-picture menus.
+  - Kept the existing exact/fallback SVG map as a visual fallback when a reference row is missing or its SVG file has not been exported yet.
+  - Exported or copied 16 SVGs into `outputs/figma-icons/`, including all 11 first-level menu icons and 5 verified sticker icons.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=figma-ref2#icons` showed 158 rendered menu entries, 148 mapped to Figma reference rows, 9 still intentionally unmapped because the new reference table has no matching visible label, and 0 unloaded images.
+  - Attempted to automate all 187 SVG exports through a local receiver, but the Figma `use_figma` runtime exposes neither `fetch` nor `XMLHttpRequest`, so direct POST-to-localhost is unavailable. Continue either with small base64 export batches or a REST export route if a Figma API token is available.
+- Removed the entire Icons section from `outputs/component-library-overview.html` at the user's request.
+  - Deleted the sidebar `Icons 图标` entry, the `#icons` section content, and the icon/menu preview runtime script.
+  - Kept exported icon assets on disk for possible later reuse, but they are no longer rendered by the component library page.
+  - Adjusted hash-based navigation highlighting so `#general` remains correctly active after removing the Icons section.
+- Filled the `General 通用` section from the source Figma file `AboqiqKc6xVuTknstEJUte`.
+  - Added six real component cards with Figma preview screenshots: `Button 按钮` (`108:6313`), `Switch 开关` (`108:9529`), `Loading 加载` (`108:3480`), `Label / Tag 标签` (`108:6607`), `Button Icon 按钮图标` (`108:3019`), and `Button Sound 声音按钮` (`108:2058`).
+  - Saved previews under `outputs/component-previews/`.
+  - Updated thumbnail styling so cards with Figma previews render real images instead of placeholder geometry.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=general-fill1#general`: 6 cards, 0 unloaded images, active nav `general`, no horizontal overflow.
+- Converted the `General 通用` section from static Figma screenshots into live interactive HTML/CSS demos.
+  - `Switch 开关`: normal role=switch behavior with on/off/disabled controls.
+  - `Loading 加载`, `Label / Tag 标签`, `Button Icon 按钮图标`, and `Button Sound 声音按钮` now expose lightweight state controls instead of preview images.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=interactive-general-final#general`: 6 component labs, 26 controls, 0 screenshot previews remaining in General, 0 unloaded images, no horizontal overflow.
+- Rebuilt only `Button 按钮` from the real Figma variant set instead of temporary inferred controls.
+  - Source Figma node: `108:6313`.
+  - Actual variant axes: `类型` (`蓝色按钮` / `白色按钮` / `红色按钮`), `尺寸` (`48` / `44` / `36` / `32`), `图标` (`No` / `Yes`), and `圆角矩形` (`Yes` / `No`).
+  - Preserved extracted Figma metrics: fixed width `200px`, heights `48/44/36/32`, radius `8px` for rounded rectangle and `100px` for pill, blue fill `#00BCF0`, red text `#FF4747`, and `PingFang SC Medium` sizing from the variant data.
+  - Removed the previous made-up Button state controls from the rendered Button demo. The page now exposes only the variant dimensions present in Figma.
+- Replaced the `General 通用` section with the user's newer Figma component grouping from file `lDDNSR1goFYDkm8Qc5MNgZ`.
+  - New source groups: `Slider 滑块` (`1:7`), `Scale 刻度` (`1:114`), `Slider 滑块` (`1:261`), and `Opacity 不透明度` (`1:462`).
+  - The HTML now shows four live parameter-control cards instead of the previous Button/Switch/Loading/Label/Icon/Sound cards.
+  - Figma variant/state chips are preserved from the component sets: `20% / 0% / 100%`, `Middle / Left / Right`, `右端 / 中间 / 左端`, and `100% / 50% / 0%`.
+  - Each card is implemented as real HTML/CSS controls with a range input and tick/marker visuals, not as a screenshot.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=new-general3#general`: 4 parameter labs, 0 old General labs, active nav `general`, no horizontal overflow, and chip clicks update marker/value state.
+- Synced `General 通用` again after the user deleted one slider in Figma.
+  - Current source groups in `lDDNSR1goFYDkm8Qc5MNgZ`: `Slider 滑块` (`1:7`), `Scale 刻度` (`1:114`), and `Opacity 不透明度` (`1:462`).
+  - Removed the deleted endpoint slider card (`1:261`) from HTML and changed General to `03 items`.
+  - Rebuilt tick marks as real evenly-spaced DOM line elements instead of gradient backgrounds: 26 ticks for Slider/Opacity and 31 ticks for Scale.
+  - Removed the internal crosshair/grid lines from component cards.
+  - Updated Scale interaction so the yellow center indicator stays fixed while the underlying ticks move left/right; edge fade is handled with a horizontal mask.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=figma-general-polish1#general`: 3 parameter labs, deleted endpoint card absent, no horizontal overflow, Scale yellow marker fixed while tick offset changes.
+- Addressed browser comment on the `Opacity 不透明度` and `Scale 刻度` cards.
+  - Increased the component-card background override specificity so inherited thumbnail center lines no longer appear inside live component cards.
+  - Changed Opacity scale labels to absolute percentage positions (`0/25/50/75/100`) so the five numbers distribute evenly under the tick track.
+  - Connected Scale chip/input updates to the right-side numeric value while keeping the yellow center marker fixed and moving only the tick strip.
+  - Added direct chip update handlers in addition to delegated events for more stable interaction inside the local preview page.
+- Refined `Opacity 不透明度` to match the Figma tick geometry exactly.
+  - Extracted visible tick geometry from Figma node `1:462`: track x `20`, width `303`, 21 visible ticks, `15.15px` spacing, long ticks at `0/75.75/151.5/227.25/303`, long height `14`, short height `8`.
+  - Updated the HTML tick renderer to use absolute tick coordinates instead of flex distribution.
+  - Matched Figma label x positions: `0%` at `12`, `25%` at `84`, `50%` at `160`, `75%` at `236`, and `100%` at `309`.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=figma-opacity-exact2#general`: 21 ticks, 303px track width, exact tick centers, no horizontal overflow.
+- Added the current Figma slider component set from file `lDDNSR1goFYDkm8Qc5MNgZ`, node `1:760`, into the `General 通用` list.
+  - Source component set: `Tab Bar 导航栏`, 16 variants.
+  - Added five live cards using the Figma variant Type names: `滑块 Slider`, `有默认点滑块 Slider`, `档位滑块 GearSider`, `透明度滑块 Transparency`, and `两滑块 Two Sliders`.
+  - Preserved the Figma state groupings: `左 left`, `中间 middle` where present, `正常 Normal`, and `不可点 Disabled`.
+  - General now has `08 items`: the three earlier refined controls plus the five new slider-variant cards.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=slider-variants1#general`: 8 cards, 5 slider variant labs, no horizontal overflow, and state chips update slider values/ticks.
+- Reworked the five newly-added slider variant cards toward 1:1 Figma geometry instead of the earlier simplified slider visuals.
+  - Extracted exact layer geometry from Figma variants: component card `343x84`, title at `16,16`, slider instance at `16,44`, and base track `311x24`.
+  - Rebuilt the slider preview cards to match those dimensions and the clipped `343x24` progress-pill model used by Figma.
+  - Replaced the simplified gear tick lines with the Figma-style five dot positions.
+  - Rebuilt the two-slider variant as two side-by-side `165.5x84` cards with `133.5x24` tracks.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=slider-figma-exact1#general`: card/track dimensions match Figma, gear has 5 dots, two-slider subcards match `165.5x84`, and no horizontal overflow.
+- Expanded the five slider component cards so every Figma state/variant is visible at once instead of hidden behind state chips.
+  - The five slider Type cards are now full-width rows in the General list.
+  - Each card contains a responsive `slider-variant-gallery`: mobile/narrow widths use one `343px` Figma slider per row; desktop widths use two `343px` sliders per row.
+  - All 16 Figma variants from component set `1:760` are now displayed as individual interactive slider previews.
+  - Disabled variants keep disabled range inputs; active variants remain draggable.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=slider-expanded1#general`: 16 visible slider previews, 5 wide Type cards, 6 disabled inputs, mobile one-column layout without overflow; desktop check showed `343px 343px` two-column layout without overflow.
+- Updated General layout after the user clarified that "one row two" means two component cards per row, not two slider states inside a full-width card.
+  - `#general .archive` now uses two component-card columns when there is enough width, with `minmax(343px, 1fr)` to preserve Figma slider width.
+  - Narrow/mobile widths still collapse to one column to avoid shrinking or overflowing the `343px` slider components.
+  - Removed the full-row behavior from the expanded slider Type cards; all General cards, including the earlier refined Slider/Scale/Opacity cards, participate in the same two-column component grid.
+  - Browser verification on `http://127.0.0.1:4176/component-library-overview.html?v=general-two-col1#general`: desktop columns measured as two `436px` cards; 415px viewport measured as one `385px` column with no horizontal overflow.
+- Completed interaction wiring for the newly-added large slider variant cards.
+  - The 16 visible slider variants now listen directly through `[data-slider-variant]`, so the expanded gallery sliders are interactive instead of relying on the older lab wrapper.
+  - Dragging updates the thumb and clipped progress pill in real time; disabled variants keep non-interactive range inputs.
+  - `档位滑块 GearSider` snaps to five Figma dot positions, and `两滑块 Two Sliders` updates each sub-slider independently.
+  - Preserved Figma initial geometry by syncing input values without rewriting visual CSS variables on page load.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=slider-interactive1#general`: script syntax OK, local server `200 OK`, 22 range inputs, 16 slider variant cards, and 6 disabled inputs.
+- Reduced duplicate state previews now that the large slider cards are interactive.
+  - Removed left/middle-only previews that can be reached by dragging the main slider.
+  - Each of the five large slider groups now keeps one interactive Normal preview plus one Disabled preview.
+  - Updated card metadata/notes to describe the interactive coverage instead of listing every static state.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=slider-dedupe1#general`: script syntax OK, local server `200 OK`, 10 slider variant preview cells, 15 range inputs, and 6 disabled inputs.
+- Added the current Figma modal component variants from file `lDDNSR1goFYDkm8Qc5MNgZ` into `Feedback / Overlay`.
+  - Source container: `11:3222`; variants: `11:3223`, `11:3231`, `11:3238`, `11:3245`, `11:3251`, `11:3259`, `11:3267`, and `11:3289`.
+  - Replaced the old placeholder cards (`Toast`, `Action Sheet`, `Popup`, `Modal State`) with 8 HTML/CSS modal cards, one Figma style per card.
+  - Recreated the dark translucent modal surface, 24px/20px radii, blur treatment, pill buttons, danger/primary button colors, stacked actions, compact progress modal, and media-confirm modal without depending on expiring Figma image URLs.
+  - `#feedback .archive` now uses the same two-column `minmax(343px, 1fr)` layout pattern as General and collapses to one column on mobile.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=modals1#feedback`: local server `200 OK`, script syntax OK, 8 Figma modal cards, and 0 old Feedback placeholder entries.
+- Tightened the modal cards to match the original Figma sizing and typography parameters.
+  - Locked the modal variant dimensions to the Figma symbols: `343x204`, `343x132`, `343x244`, `343x240`, `200x164`, and `343x162`.
+  - Set the modal blur to the Figma effect radius (`80px`), preserved `PingFang SC` Regular/Medium weights (`400/500`), and fixed title/body/action typography to the extracted `16/14/17px` sizes with `28/22px` line heights.
+  - Restored the Default modal's media preview as a `198x50` GIF area with a `198x36` purple track and `186x6` lower dot frame instead of a simplified single track.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=modals-exact1#feedback`: local server `200 OK`, script syntax OK, and 8 unique modal style markers present.
+- Updated the `标题 + icon` modal to use the user's provided icon source.
+  - Converted `/Users/cyh/Desktop/icon.pdf` to `outputs/assets/delete-icon.png` (`36x36`) and copied the original PDF to `outputs/assets/delete-icon.pdf` for traceability.
+  - Replaced the hand-drawn trash SVG with the generated PNG asset and preserved the exact `36x36` icon container.
+  - Matched the provided title-icon modal code for `backdrop-filter: blur(40px)` while leaving other modal variants unchanged.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=title-icon-exact1#feedback`: local page `200 OK`, icon asset `200 OK`, script syntax OK, and the Feedback section references `assets/delete-icon.png`.
+- Fixed the `标题 + icon` modal title text rendering after browser comment review.
+  - Added a high-specificity rule for the title text: `16px`, `28px` line-height, `400` weight, and pure white `#ffffff`.
+  - Disabled the global `.work:hover .thumb { opacity: 0.6; }` effect for real component labs so modal text no longer appears gray when hovering or when the browser comment overlay targets it.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=title-icon-text1#feedback`: local page `200 OK`, script syntax OK, and the exact title rule is present.
+- Updated all modal title text after browser comment review.
+  - Forced `.figma-modal-title` and `.figma-modal-subtitle` inside modal previews to pure white `#ffffff`, `16px`, `28px` line height, `400` weight, and opacity `1`.
+  - This specifically covers every visible `标题` string in the Feedback modal cards, including the subtitle variant.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=modal-title-white1#feedback`: local page `200 OK`, script syntax OK, and the high-specificity title rule is present.
+- Renamed and rebuilt the `Default` modal as `卡点弹窗` using the user's provided structure.
+  - Updated the card title from `Default` to `卡点弹窗`.
+  - Matched the provided modal structure: outer gap `10px`, top padding `28px`, bottom padding `16px`, `blur(40px)`, inner `16px` horizontal padding, and `22px` content/action gap.
+  - Rebuilt the B'eat Sync preview as a `198x50` block with a `198x36` purple music track, dark lower overlay, and exactly 7 real yellow dot elements spaced by `24px`.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=beat-modal1#feedback`: local page `200 OK`, script syntax OK, `卡点弹窗` present, old `Default` card title absent, and 7 dot elements present.
+- Rebuilt the compact modal below `卡点弹窗` as `等待弹窗`.
+  - Copied `/Users/cyh/Desktop/Loading Icon.svg` to `outputs/assets/loading-icon.svg` and used it inside the `84x44` icon frame at `left: 26px; top: 6px`.
+  - Matched the provided compact modal structure: `200px` width, `24px` top padding, `20px` radius, `blur(40px)`, `24px` content/action gap, and `0.33px` top divider.
+  - Split the progress text into `PingFang SC` for `正在生成配音...` and `WeRead LS` fallback stack for `36%`, both at `17px`, `500`, `28px` line-height.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=waiting-modal1#feedback`: local page `200 OK`, SVG asset `200 OK`, script syntax OK, `等待弹窗` present, and old compact title `弹窗` absent.
+- Fixed the `等待弹窗` progress text after browser comment review.
+  - Forced `.modal-progress-text`, its `span`, and its `strong` to pure white `#ffffff`, explicit `17px`, `28px` line-height, and `500` weight.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=waiting-text-white1#feedback`: local page `200 OK`, script syntax OK, and the high-specificity progress text rule is present.
+- Tightened the `等待弹窗` layout to match the provided reference image.
+  - Added compact-modal-specific layout so it no longer inherits the generic modal copy grid.
+  - Locked the content stack to vertical flex with `gap: 4px`, kept the icon frame at `84x44`, centered the progress text as a single flex row, and fixed the cancel row to `52px` with `10px` padding.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=waiting-layout1#feedback`: local page `200 OK`, script syntax OK, compact copy override present, and cancel row fixed-height rule present.
+- Updated the `等待弹窗` compact modal to follow the user's exact provided HTML layout.
+  - Removed the forced `height: 164px` and the forced `52px` cancel row so the modal lays out naturally from `padding-top: 24px`, content stack, `gap: 24px`, and `padding: 10px` on the cancel row.
+  - Switched the compact modal frame from border to `outline: 1px ...; outline-offset: -1px`, matching the provided code.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=waiting-exact-code1#feedback`: local page `200 OK`, script syntax OK, compact modal uses `height: auto`, and the fixed cancel-row height is absent.
+- Updated the `标题 + 副标题` modal to follow the user's provided HTML layout.
+  - Removed the forced `162px` height and set the modal to natural layout with `padding-top: 22px`, `padding-bottom: 16px`, outer `gap: 10px`, `outline-offset: -1px`, and `blur(40px)`.
+  - Added the inner `16px` horizontal padding wrapper and separated the title/subtitle into two stacked groups with `8px` gaps.
+  - Restored subtitle typography to the provided `14px`, `22px` line-height, and `400` weight while leaving the main title at `16px`, `28px`.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=subtitle-modal1#feedback`: local page `200 OK`, script syntax OK, subtitle modal uses natural height, and subtitle `14px/22px` rules are present.
+- Replaced the local `Navigation` placeholder cards with an Ant Design overview-style dark Navigation section.
+  - Source reference: `https://ant.design/components/overview/`, Navigation group items: `Anchor`, `Breadcrumb`, `Dropdown`, `Menu`, `Pagination`, `Steps`, and `Tabs`.
+  - Updated the section count to `07 items` and removed the old placeholders (`Tab Bar`, `Tabs`, `Secondary Tabs`, `Nav Bar`).
+  - Added dark preview cards with title bars and simplified component illustrations for each Navigation item, using the current page's dark palette and Ant blue accents.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=ant-navigation1#navigation`: local page `200 OK`, script syntax OK, 7 `ant-nav-card` previews, all 7 expected item names present, and old Navigation placeholders absent.
+- Updated the Ant-style `Navigation` section to use local downloaded Ant overview assets and a 3-column row layout.
+  - Crawled the Ant Design overview HTML and extracted the Navigation preview image URLs for `Anchor`, `Breadcrumb`, `Dropdown`, `Menu`, `Pagination`, `Steps`, and `Tabs`.
+  - Downloaded those assets into `outputs/assets/ant-navigation/*.svg`; the HTML now references only local files and has no remote `mdn.alipayobjects` / `gw.alipayobjects` URLs in the Navigation section.
+  - Changed `#navigation .archive` to `repeat(3, minmax(240px, 1fr))`, with responsive fallback to 2 columns on medium screens and 1 column on mobile.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=ant-navigation-assets1#navigation`: local page `200 OK`, script syntax OK, 7 local asset references, 0 remote Ant image references, and all 7 SVG files present locally.
+- Adjusted the new Ant Navigation cards so all except `Anchor` use a sky-blue and white preview treatment.
+  - Added `.ant-nav-preview.is-sky` with a `#00BCF0`-based blue/white background and disabled the dark invert filter for those preview SVGs.
+  - Applied `is-sky` to `Breadcrumb`, `Dropdown`, `Menu`, `Pagination`, `Steps`, and `Tabs`; `Anchor` keeps the previous dark transformed look.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=ant-navigation-sky1#navigation`: local page `200 OK`, script syntax OK, 6 `is-sky` previews, and Anchor is not sky-styled.
+- Rolled back the sky-blue treatment on the Ant Navigation cards at the user's request.
+  - Removed `.ant-nav-preview.is-sky` styling and all `is-sky` classes from Navigation previews.
+  - Preserved the previous version's 3-column layout and local Ant SVG assets.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=ant-navigation-assets2#navigation`: local page `200 OK`, script syntax OK, 0 `is-sky` classes, 7 local asset references, and 3-column layout still present.
+- Recolored the Ant Navigation local SVG assets after browser comment review.
+  - Left `Anchor` unchanged.
+  - For `Breadcrumb`, `Dropdown`, `Pagination`, `Steps`, and `Tabs`, replaced black `#000000` with `#B4B4B4` and Ant blue/yellow highlight colors `#1677FF` / `#1777FF` with `#348CFF`.
+  - Applied `class="is-recolored"` to the 6 non-Anchor preview images so they no longer use the global dark invert filter; `Menu` also uses this no-filter path even though its source SVG did not contain black/yellow values.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=ant-navigation-recolor1#navigation`: local page `200 OK`, script syntax OK, 6 recolored image classes, Anchor not recolored, and edited SVG color values confirmed locally.
+- Removed `Dropdown` and `Menu` from the Ant-style Navigation section.
+  - Updated section count from `07 items` to `05 items`.
+  - Remaining Navigation cards: `Anchor`, `Breadcrumb`, `Pagination`, `Steps`, and `Tabs`.
+  - Kept downloaded `dropdown.svg` and `menu.svg` assets on disk for possible later reuse, but the HTML no longer references them.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=nav-no-dropdown-menu1#navigation`: local page `200 OK`, script syntax OK, `05 items` present, and `Dropdown` / `Menu` absent from the Navigation section.
+- Converted the `Pagination` Navigation preview from a static SVG image to live HTML buttons.
+  - Clicking page `1` to `5` now moves the active state to that number.
+  - Active page styling only changes text color to `#348CFF`; no border or background is added.
+  - The local `pagination.svg` asset remains on disk, but the component library HTML no longer references it for this card.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=pagination-live1#navigation`: local page `200 OK`, script syntax OK, live pagination present, `pagination.svg` not referenced, and `.ant-pagination-live button.is-active` contains only `color: #348cff;`.
+- Added the icon state row from the new General Figma file.
+  - Source Figma frame: `lDDNSR1goFYDkm8Qc5MNgZ`, node `12:882` (`Cell`).
+  - Added a full-width `Icon 图标状态` card to the General section and updated the General count to `09 items`.
+  - The card shows both the original horizontal icon row and a separate per-icon grid for `无 / 自动 / 推进 / 拉远 / 左移 / 右移 / 上移 / 下移 / 旋转 / 摇摆`.
+  - Downloaded available Figma SVG assets into `outputs/assets/figma-icons/`; rebuilt missing empty-return assets as local SVGs so the page does not depend on expiring Figma URLs.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=figma-icons1#general`: local page `200 OK`, script syntax OK, all 10 labels present, no zero-byte icon files, and local SVG assets return `200 OK`.
+- Resized the General icon state row to match the user's `Cell.png` reference.
+  - Treated the `2166x306` PNG as a 2x reference for an approximate `1083x153` design row.
+  - Updated the strip to `1083x153`, icon cells to `80x80`, selected border to `2px`, cell radius to `10px`, icon box to `36x36`, arrow icons to `32x32`, text to `16px/20px`, and icon/text gap to `8px`.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=figma-icons-size1#general`: local page `200 OK`, script syntax OK, target sizing rules present, and no zero-byte icon assets.
+- Replaced the General icon state row assets with the user's PDF icon folder.
+  - Source folder: `/Users/cyh/Desktop/未命名文件夹`.
+  - Copied the original PDFs into `outputs/assets/figma-icons/pdf-source/` and converted each to a local `30x30` PNG in `outputs/assets/figma-icons/from-pdf/`.
+  - Replaced all 20 visible icon references in the `Icon 图标状态` card (10 in the horizontal row and 10 in the per-icon grid) with the converted assets.
+  - Mapped `icon_mask_back.pdf` to the `拉远` item and used the real `icon_mask_left/right` files instead of rotating a shared arrow asset.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-pdf-replace1#general`: local page `200 OK`, script syntax OK, all PNGs are `30x30`, card has 20 `from-pdf` refs, and no old SVG refs remain inside the icon card.
+- Simplified the General `Icon 图标状态` card to keep only the individual icon grid.
+  - Removed the top full-width horizontal icon row and deleted its unused CSS.
+  - Converted the 10 individual icon items into clickable buttons.
+  - Clicking an icon moves the `is-selected` white-border state to that item and updates `aria-pressed`; only one icon is selected at a time, starting with `无`.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-grid-interactive1#general`: local page `200 OK`, script syntax OK, no old strip markup/CSS remains, 10 icon buttons exist, one default selected item exists, and the click handler is present.
+- Locked the individual General icon buttons to the user's provided Figma component proportions.
+  - Each clickable icon item is now fixed at `56x56` with `padding-bottom: 2px`, `8px` radius, `0.33px` inner outline, `30x30` icon image, and `10px` PingFang SC label text.
+  - Selected state uses `outline: 2px solid #ffffff` with negative outline offset, so selecting an item does not change its layout size.
+  - The icon grid uses fixed `56px` columns with centered wrapping; responsive breakpoints no longer override the icon component size or proportions.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-fixed-56#general`: local page `200 OK`, script syntax OK, fixed-size rules present, no responsive icon-grid override, and 10 clickable icon buttons remain.
+- Changed the General icon button layout to a single horizontal row for web.
+  - `.figma-icon-grid` now uses `display: flex`, `flex-wrap: nowrap`, centered alignment, and `overflow-x: auto`.
+  - The individual icon component remains fixed at `56x56`; narrow screens scroll horizontally rather than resizing or wrapping the component.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-horizontal1#general`: local page `200 OK`, script syntax OK, horizontal no-wrap rules present, fixed button size present, and 10 icon buttons remain.
+- Removed the outer preview frame from the General icon row and enlarged the icon artwork.
+  - `.icon-library-lab` now has no border and transparent background, while each individual `56x56` icon button keeps its own outline/selected state.
+  - The icon image artwork inside each button increased from `30x30` to `34x34`, preserving aspect ratio and keeping the button size unchanged.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-no-frame-large1#general`: local page `200 OK`, script syntax OK, outer frame removal rules present, enlarged icon rules present, and 10 icon buttons remain.
+- Tightened the General icon card container and added a mobile-specific layout.
+  - Removed the inherited `.thumb` fixed aspect ratio from `.icon-library-lab` with `aspect-ratio: auto`, set `height: auto`, reduced the container to `min-height: 56px`, and removed its padding.
+  - Desktop keeps a single horizontal no-wrap row.
+  - Mobile (`max-width: 640px`) now wraps the icon buttons and uses `overflow-x: visible`, so no horizontal scrollbar appears on phones.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-mobile-wrap1#general`: local page `200 OK`, script syntax OK, compact container rules present, mobile wrap/no-scrollbar rules present, and 10 icon buttons remain.
+- Reworked the General icon list to fill the available content width and use real SVG assets.
+  - Copied `/Users/cyh/Desktop/未命名文件夹/*.svg` into `outputs/assets/figma-icons/svg-source/`.
+  - Replaced all icon references in the `Icon 图标状态` card from converted PNGs to local SVG files.
+  - Changed the list to a 5-column full-width CSS grid: each button is `width: 100%` with `aspect-ratio: 1 / 1`, so the 10 buttons occupy two rows and the overall list width matches the content area.
+  - Removed horizontal scrolling for this icon list; mobile uses the same 5-column responsive scaling instead of a scrollbar.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-svg-fullwidth1#general`: local page `200 OK`, script syntax OK, 10 SVG refs, 0 old PNG refs in the card, 5-column full-width grid rules present, and SVG asset requests return `200 OK`.
+- Rolled the General icon list layout back to the prior fixed-size version while keeping SVG assets.
+  - Restored desktop `flex` horizontal no-wrap layout with fixed `56x56` icon buttons and `34x34` rendered SVG artwork.
+  - Kept mobile wrapping with `overflow-x: visible`, so mobile does not use a horizontal scrollbar.
+  - All 10 icon references remain local SVGs from `outputs/assets/figma-icons/svg-source/`; no PNG refs remain inside the icon card.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-rollback-svg1#general`: local page `200 OK`, script syntax OK, desktop no-wrap/mobile wrap rules present, fixed sizes present, 10 SVG refs, 0 PNG refs, and SVG asset requests return `200 OK`.
+- Doubled the General icon cell proportions after browser comment review.
+  - Each icon button increased from `56x56` to `112x112`.
+  - Internal SVG artwork increased from `34x34` to `68x68`, text from `10px` to `20px`, radius from `8px` to `16px`, default outline from `0.33px` to `0.66px`, selected outline from `2px` to `4px`, and grid gap from `10px` to `20px`.
+  - All 10 icon assets remain local SVGs.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-cell-2x1#general`: local page `200 OK`, script syntax OK, all 2x sizing rules present, and 10 SVG refs remain.
+- Adjusted the enlarged General icon cells to a fixed `90px` height.
+  - Kept the enlarged width at `112px` while changing each icon button height, min-height, and max-height to `90px`.
+  - Updated `.icon-library-lab` min-height to `90px`.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-cell-height90#general`: local page `200 OK`, script syntax OK, width `112px`, height/min/max-height `90px`, and 10 SVG refs remain.
+- Rolled the General icon list back to the fixed-size SVG version requested as the "version before last".
+  - Restored `56x56` cells, `34x34` rendered SVGs, `10px` label text, `8px` radius, `0.33px` default outline, `2px` selected outline, and `10px` grid gap.
+  - Kept all 10 icons as local SVG assets with no PNG references in the card.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-rollback-prev2#general`: local page `200 OK`, script syntax OK, restored sizing rules present, 10 SVG refs, and 0 PNG refs.
+- Scaled the fixed-size General icon cells up to 1.5x after browser comment review.
+  - Cell size changed from `56x56` to `84x84`.
+  - Internal SVG size changed from `34x34` to `51x51`, text from `10px` to `15px`, radius from `8px` to `12px`, default outline from `0.33px` to `0.5px`, selected outline from `2px` to `3px`, and gap from `10px` to `15px`.
+  - All 10 icon assets remain local SVGs.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-cell-1p5x1#general`: local page `200 OK`, script syntax OK, all 1.5x sizing rules present, and 10 SVG refs remain.
+- Equalized the General icon list inner spacing.
+  - `.figma-icon-grid` now uses `padding: 15px` on all four sides and `box-sizing: border-box`.
+  - The mobile override keeps the same `15px` padding while still wrapping and avoiding horizontal scroll.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-padding-equal1#general`: local page `200 OK`, script syntax OK, desktop/mobile `15px` padding rules present, and 10 SVG refs remain.
+- Removed horizontal scrolling from the General icon list on desktop.
+  - `.figma-icon-grid` now uses `flex-wrap: wrap` and `overflow-x: visible` by default, so both desktop and mobile wrap naturally.
+  - Kept the current `84x84` cell size, `15px` gap/padding, and SVG assets.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-no-scroll-desktop1#general`: local page `200 OK`, script syntax OK, desktop wrap/no-scroll rules present, and 10 SVG refs remain.
+- Set the desktop General icon list to exactly five columns.
+  - `.figma-icon-grid` now uses CSS grid with `grid-template-columns: repeat(5, 84px)`, so the 10 icons display as two rows of five on desktop.
+  - Mobile uses `repeat(auto-fit, 84px)` to adapt without horizontal scrolling.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=icon-grid-five1#general`: local page `200 OK`, script syntax OK, desktop 5-column grid present, mobile auto-fit present, 10 buttons, and 10 SVG refs.
+- Cleaned the component library page down to only filled content.
+  - Removed unused placeholder sections: `Data Entry / Controls`, `Media / Editor`, `Audio`, `Home / Import`, `Patterns`, and the old `interaction states` reference block.
+  - Removed the unfilled `Typography`, `Spacing`, and `Radius & Shadow` placeholders from Foundations.
+  - Updated the sidebar to the real filled sections only: `Color`, `Controls`, `Navigation`, and `Dialogs`.
+  - Rewrote the visible titles, metadata, and notes for filled components so they describe the actual connected content, including color tokens, icon selection, sliders, navigation examples, and dialog variants.
+  - Removed now-unused CSS for the deleted foundation-mini and interaction-state blocks.
+  - Verification on `http://127.0.0.1:4176/component-library-overview.html?v=clean-filled-content1#general`: local page `200 OK`, script syntax OK, section ids are `foundations/general/navigation/feedback`, removed placeholder terms absent, and filled-content counts/titles present.

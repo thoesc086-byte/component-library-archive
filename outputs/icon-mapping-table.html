@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Figma Icon Reference Table</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101010;--surface:#181818;--line:#303030;--text:#eee;--muted:#999;--blue:#6aa8ff;--warn:#dfc36d;--ok:#7bd88f}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",Arial,sans-serif}.page{max-width:1440px;margin:0 auto;padding:44px 36px 80px}header{display:flex;justify-content:space-between;gap:28px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:24px}h1{margin:0;font-size:32px;font-weight:400}.sub{margin:8px 0 0;color:var(--muted);font-size:13px}.stats{display:flex;gap:12px}.stat{min-width:112px;border:1px solid var(--line);background:var(--surface);padding:12px}.stat strong{display:block;font-size:22px;font-weight:400}.stat span{color:var(--muted);font-size:11px}.toolbar{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:1fr 260px 170px;gap:12px;padding:16px 0;background:rgba(16,16,16,.94);backdrop-filter:blur(12px)}input,select{min-height:40px;border:1px solid var(--line);background:var(--surface);color:var(--text);padding:8px 12px;font:inherit}table{width:100%;border-collapse:collapse;table-layout:fixed;border-top:1px solid var(--line)}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}th{position:sticky;top:72px;z-index:2;background:rgba(16,16,16,.96);color:var(--muted);font-size:11px;font-weight:400;letter-spacing:.7px}.idx{width:64px;color:var(--muted)}.menu{width:260px}.label{width:140px;font-size:15px;font-weight:500}.icon{width:90px}.iconbox{display:grid;place-items:center;width:52px;height:52px;border:1px solid var(--line);background:#1f1f1f}.iconbox img{width:28px;height:28px;object-fit:contain}.node{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.badge{display:inline-flex;padding:3px 8px;border:1px solid rgba(106,168,255,.4);color:var(--blue);font-size:12px}.badge.missing{color:var(--warn);border-color:rgba(223,195,109,.45)}.badge.ready{color:var(--ok);border-color:rgba(123,216,143,.45)}.empty{display:none;padding:36px;color:var(--muted);text-align:center}@media(max-width:900px){.page{padding:28px 16px}.stats{display:none}.wrap{overflow:auto}table{min-width:1180px}.toolbar{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div>
+        <h1>Figma Icon Reference Table</h1>
+        <p class="sub">来自 Figma 对照表 2:2233，共 <span id="rowTotalText">187</span> 行。SVG 文件按行号保存到 <code>outputs/figma-icons</code>，导出后会自动显示预览。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="totalRows">0</strong><span>rows</span></div>
+        <div class="stat"><strong id="totalMenus">0</strong><span>menus</span></div>
+        <div class="stat"><strong id="readyRows">0</strong><span>svg ready</span></div>
+      </div>
+    </header>
+    <section class="toolbar">
+      <input id="q" type="search" placeholder="搜索菜单、文字、节点 ID">
+      <select id="menu"><option value="all">全部菜单</option></select>
+      <select id="status"><option value="all">全部状态</option><option value="ready">已导出</option><option value="missing">待导出</option></select>
+    </section>
+    <section class="wrap">
+      <table>
+        <thead><tr><th class="idx">#</th><th class="menu">所属菜单</th><th class="label">文字</th><th class="icon">图标</th><th>Icon clone 节点</th><th>原图标节点 ID</th><th>Figma 行</th><th>状态</th></tr></thead>
+        <tbody id="body"></tbody>
+      </table>
+      <div id="empty" class="empty">没有匹配结果</div>
+    </section>
+  </main>
+  <script>
+    const body = document.getElementById('body');
+    const q = document.getElementById('q');
+    const menu = document.getElementById('menu');
+    const status = document.getElementById('status');
+    const empty = document.getElementById('empty');
+    let rows = [];
+
+    function cell(text, className, title) {
+      const td = document.createElement('td');
+      if (className) td.className = className;
+      td.textContent = text;
+      if (title) td.title = title;
+      return td;
+    }
+
+    function imageExists(path) {
+      return new Promise((resolve) => {
+        const img = new Image();
+        img.onload = () => resolve(true);
+        img.onerror = () => resolve(false);
+        img.src = path + '?v=' + Date.now();
+      });
+    }
+
+    async function hydrateStatus() {
+      await Promise.all(rows.map(async (row) => {
+        row.ready = await imageExists(row.iconPath);
+      }));
+      document.getElementById('readyRows').textContent = rows.filter((row) => row.ready).length;
+    }
+
+    function render() {
+      const query = q.value.trim().toLowerCase();
+      const menuValue = menu.value;
+      const statusValue = status.value;
+      const filtered = rows.filter((row) => {
+        const matchesMenu = menuValue === 'all' || row.menu === menuValue;
+        const matchesStatus = statusValue === 'all' || (statusValue === 'ready' ? row.ready : !row.ready);
+        const haystack = [row.menu, row.label, row.rowId, row.iconFrameId, row.iconNodeId, row.originalNodeId].join(' ').toLowerCase();
+        return matchesMenu && matchesStatus && (!query || haystack.includes(query));
+      });
+      body.replaceChildren();
+      filtered.forEach((row) => {
+        const tr = document.createElement('tr');
+        tr.appendChild(cell(row.index, 'idx'));
+        tr.appendChild(cell(row.menu));
+        tr.appendChild(cell(row.label, 'label'));
+        const iconTd = document.createElement('td');
+        const iconBox = document.createElement('div');
+        iconBox.className = 'iconbox';
+        if (row.ready) {
+          const img = document.createElement('img');
+          img.src = row.iconPath;
+          img.alt = '';
+          iconBox.appendChild(img);
+        }
+        iconTd.appendChild(iconBox);
+        tr.appendChild(iconTd);
+        tr.appendChild(cell(row.iconNodeId, 'node', row.iconNodeId));
+        tr.appendChild(cell(row.originalNodeId, 'node', row.originalNodeId));
+        tr.appendChild(cell(row.rowId, 'node', row.rowId));
+        const stateTd = document.createElement('td');
+        const badge = document.createElement('span');
+        badge.className = 'badge ' + (row.ready ? 'ready' : 'missing');
+        badge.textContent = row.ready ? '已导出' : '待导出';
+        stateTd.appendChild(badge);
+        tr.appendChild(stateTd);
+        body.appendChild(tr);
+      });
+      empty.style.display = filtered.length ? 'none' : 'block';
+    }
+
+    fetch('figma-icon-reference-rows.json')
+      .then((res) => res.json())
+      .then(async (data) => {
+        rows = data;
+        const menus = [...new Set(rows.map((row) => row.menu))];
+        menus.forEach((name) => {
+          const option = document.createElement('option');
+          option.value = name;
+          option.textContent = name;
+          menu.appendChild(option);
+        });
+        document.getElementById('totalRows').textContent = rows.length;
+        document.getElementById('rowTotalText').textContent = rows.length;
+        document.getElementById('totalMenus').textContent = menus.length;
+        await hydrateStatus();
+        render();
+      });
+
+    [q, menu, status].forEach((control) => {
+      control.addEventListener('input', render);
+      control.addEventListener('change', render);
+    });
+  </script>
+</body>
+</html>
